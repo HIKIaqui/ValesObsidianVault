@@ -6,7 +6,7 @@ tags:
 ---
 
 **Nome popular:** Ossudo
-**Tipo:** Semi-Humano  
+**Tipo:** Semi-Humano
 **[[Graus de Perigo|Grau de Perigo]]:** 3 (Extremo)  
 **Habitat:** Regiões isoladas dos Vales, inclusive nas proximidades do [[02 - Vale Sombrio|Vale Sombrio]].
 
@@ -14,7 +14,7 @@ tags:
 
 Ossudos são semi-humanos de cerca de cinco metros de altura, com membros deformados pelo crescimento extremo. Seus ossos são excepcionalmente densos e resistentes, dando um aspecto mais cheio e pronunciado à testa, aos ombros, aos joelhos e aos cotovelos. Essas saliências deram origem ao apelido usado pelos caçadores.
 
-As alterações provocadas pelo experimento também comprometeram sua capacidade cognitiva. Os Ossudos ainda pensam, sentem e conseguem criar vínculos. O medo que demonstram diante de humanos vem do que sofreram em Malaquita.
+As alterações provocadas pelo experimento também comprometeram sua capacidade cognitiva. Os Ossudos ainda pensam, sentem e conseguem criar vínculos. O medo que demonstram diante de humanos vem do que sofreram em [[02 - Malaquita|Malaquita]].
 
 Por conta das alterações em seu corpo e cérebro, sua fala é similar à de um humano que sofreu um derrame, com pausas excessivas e lentidão entre palavras sendo comum, quando o Ossudo consegue sequer falar corretamente.
 
