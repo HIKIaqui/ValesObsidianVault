@@ -1,8 +1,64 @@
 {
   "recentFiles": [
     {
+      "basename": "Ficha - Yaga",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Espírito/Ficha - Yaga.md"
+    },
+    {
       "basename": "Yaga",
       "path": "04 - Criaturas e Bestiário/Espírito/Yaga.md"
+    },
+    {
+      "basename": "Lembrado",
+      "path": "04 - Criaturas e Bestiário/Espírito/Lembrado.md"
+    },
+    {
+      "basename": "Poltergeist",
+      "path": "04 - Criaturas e Bestiário/Espírito/Poltergeist.md"
+    },
+    {
+      "basename": "Germinante",
+      "path": "04 - Criaturas e Bestiário/Espírito/Germinante.md"
+    },
+    {
+      "basename": "Fada",
+      "path": "04 - Criaturas e Bestiário/Espírito/Fada.md"
+    },
+    {
+      "basename": "Condições e Efeitos",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições e Efeitos.md"
+    },
+    {
+      "basename": "Fenda Vazada",
+      "path": "01 - Lore Geral/Termos/Sobrenatural/Fenda Vazada.md"
+    },
+    {
+      "basename": "Contrato Aberto",
+      "path": "01 - Lore Geral/Termos/Contrato Aberto.md"
+    },
+    {
+      "basename": "Colisão",
+      "path": "01 - Lore Geral/Termos/Sobrenatural/Colisão.md"
+    },
+    {
+      "basename": "Âncora Onírica",
+      "path": "01 - Lore Geral/Termos/Sobrenatural/Âncora Onírica.md"
+    },
+    {
+      "basename": "Fenda Abortada",
+      "path": "01 - Lore Geral/Termos/Sobrenatural/Fenda Abortada.md"
+    },
+    {
+      "basename": "Ficha - Corrompido",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Espírito/Ficha - Corrompido.md"
+    },
+    {
+      "basename": "Ficha - Germinante",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Espírito/Ficha - Germinante.md"
+    },
+    {
+      "basename": "Ficha - Lembrado",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Espírito/Ficha - Lembrado.md"
     },
     {
       "basename": "Ossudo",
@@ -15,26 +71,6 @@
     {
       "basename": "Sereia",
       "path": "04 - Criaturas e Bestiário/Monstro/Semi-Humano/Sereia.md"
-    },
-    {
-      "basename": "Colisão",
-      "path": "01 - Lore Geral/Termos/Sobrenatural/Colisão.md"
-    },
-    {
-      "basename": "Poltergeist",
-      "path": "04 - Criaturas e Bestiário/Espírito/Poltergeist.md"
-    },
-    {
-      "basename": "Fada",
-      "path": "04 - Criaturas e Bestiário/Espírito/Fada.md"
-    },
-    {
-      "basename": "Germinante",
-      "path": "04 - Criaturas e Bestiário/Espírito/Germinante.md"
-    },
-    {
-      "basename": "Lembrado",
-      "path": "04 - Criaturas e Bestiário/Espírito/Lembrado.md"
     },
     {
       "basename": "HunterAcademyManager_Databases",
@@ -163,42 +199,6 @@
     {
       "basename": "13 - SISTEMA DE RPG",
       "path": "13 - SISTEMA DE RPG/13 - SISTEMA DE RPG.md"
-    },
-    {
-      "basename": "Marcado",
-      "path": "13 - SISTEMA DE RPG/Personagem Jogável/Classes/Marcado.md"
-    },
-    {
-      "basename": "Classes",
-      "path": "13 - SISTEMA DE RPG/Personagem Jogável/Classes/Classes.md"
-    },
-    {
-      "basename": "Características",
-      "path": "13 - SISTEMA DE RPG/Personagem Jogável/Características.md"
-    },
-    {
-      "basename": "Crítico",
-      "path": "13 - SISTEMA DE RPG/Combate/Crítico.md"
-    },
-    {
-      "basename": "Esquiva",
-      "path": "13 - SISTEMA DE RPG/Combate/Esquiva.md"
-    },
-    {
-      "basename": "Atordoado",
-      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Atordoado.md"
-    },
-    {
-      "basename": "Exaustão",
-      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Narrativas/Exaustão.md"
-    },
-    {
-      "basename": "Fome",
-      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Narrativas/Fome.md"
-    },
-    {
-      "basename": "Distâncias",
-      "path": "13 - SISTEMA DE RPG/Combate/Distâncias.md"
     }
   ],
   "omittedPaths": [],
