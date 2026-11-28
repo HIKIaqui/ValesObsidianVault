@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 - Lore Geral/Termos/Sobrenatural/Colisão.md",
+                "file": "04 - Criaturas e Bestiário/Espírito/Yaga.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Colisão"
+              "title": "Yaga"
             }
           }
         ]
@@ -299,8 +299,13 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "04 - Criaturas e Bestiário/Espírito/Poltergeist.md",
+    "04 - Criaturas e Bestiário/Monstro/Semi-Humano/Ossudo.md",
+    "04 - Criaturas e Bestiário/Monstro/Semi-Humano/Troll.md",
+    "04 - Criaturas e Bestiário/Monstro/Semi-Humano/Sereia.md",
+    "04 - Criaturas e Bestiário/Espírito/Yaga.md",
+    "04 - Criaturas e Bestiário/Yaga.md",
     "01 - Lore Geral/Termos/Sobrenatural/Colisão.md",
+    "04 - Criaturas e Bestiário/Espírito/Poltergeist.md",
     "01 - Lore Geral/Termos/Sobrenatural",
     "04 - Criaturas e Bestiário/Espírito/Fada.md",
     "04 - Criaturas e Bestiário/Espírito/Germinante.md",
@@ -321,11 +326,6 @@
     "07 - Contratos/Lado Esquerdo/Safira/O Predador de Oleon/Investigação/Conclusões/A Garota Mais Vulnerável.md",
     "07 - Contratos/Lado Esquerdo/Safira/O Predador de Oleon/Locais/A Mata/A Cabana de Isis na Mata.md",
     "07 - Contratos/Lado Esquerdo/Safira/O Predador de Oleon/Isis.md",
-    "07 - Contratos/Lado Esquerdo/Safira/O Predador de Oleon/NPCs/Criança Testemunha.md",
-    "07 - Contratos/Lado Esquerdo/Safira/O Predador de Oleon/NPCs/Dona Mirela.md",
-    "07 - Contratos/Lado Esquerdo/Safira/O Predador de Oleon/NPCs/Bicho-Papão de Oleon.md",
-    "07 - Contratos/Lado Esquerdo/Safira/O Predador de Oleon/NPCs/Luan.md",
-    "07 - Contratos/Lado Esquerdo/Safira/O Predador de Oleon/Locais/A Mata/A Clareira na Mata.md",
     "07 - Contratos/Lado Esquerdo/Safira/O Predador de Oleon/NPCs",
     "07 - Contratos/Lado Esquerdo/Safira/O Predador de Oleon/Locais/Subsolo",
     "01 - Lore Geral/Sem título",

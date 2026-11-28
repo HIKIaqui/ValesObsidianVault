@@ -1,6 +1,22 @@
 {
   "recentFiles": [
     {
+      "basename": "Yaga",
+      "path": "04 - Criaturas e Bestiário/Espírito/Yaga.md"
+    },
+    {
+      "basename": "Ossudo",
+      "path": "04 - Criaturas e Bestiário/Monstro/Semi-Humano/Ossudo.md"
+    },
+    {
+      "basename": "Troll",
+      "path": "04 - Criaturas e Bestiário/Monstro/Semi-Humano/Troll.md"
+    },
+    {
+      "basename": "Sereia",
+      "path": "04 - Criaturas e Bestiário/Monstro/Semi-Humano/Sereia.md"
+    },
+    {
       "basename": "Colisão",
       "path": "01 - Lore Geral/Termos/Sobrenatural/Colisão.md"
     },
@@ -183,22 +199,6 @@
     {
       "basename": "Distâncias",
       "path": "13 - SISTEMA DE RPG/Combate/Distâncias.md"
-    },
-    {
-      "basename": "Deslocamento",
-      "path": "13 - SISTEMA DE RPG/Combate/Deslocamento.md"
-    },
-    {
-      "basename": "Combate",
-      "path": "13 - SISTEMA DE RPG/Combate/Combate.md"
-    },
-    {
-      "basename": "Testes e Rolagens",
-      "path": "13 - SISTEMA DE RPG/Testes e Rolagens.md"
-    },
-    {
-      "basename": "Ficha - Warg Inferior",
-      "path": "13 - SISTEMA DE RPG/Bestiário/Monstro/Aberração/Wargs/Ficha - Warg Inferior.md"
     }
   ],
   "omittedPaths": [],
