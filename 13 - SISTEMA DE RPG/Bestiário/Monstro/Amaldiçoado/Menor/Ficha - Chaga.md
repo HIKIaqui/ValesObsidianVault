@@ -18,9 +18,9 @@ pe: 6
 armadura: 0
 esquiva: 16
 atributos:
-- 2
-- 3
 - 1
+- 2
+- 0
 - 0
 - 0
 pericias:
@@ -40,6 +40,8 @@ traits:
 - name: Faro de Feridas (Passiva)
   desc: Pode seguir rastros de sangue e localizar feridas pelo cheiro a curta distância. Ferimentos Permanentes
     podem ser localizados mesmo quando o alvo não tem acúmulos de Sangramento.
+- name: Sede de Sangue (Passiva)
+  desc: Sempre ataca o alvo com o maior acúmulo de sangramentos
 - name: Escalada Antinatural (Passiva)
   desc: Consegue usar as garras para escalar superfícies verticais e se equilibrar em superfícies estreitas
     sem penalidade de movimento.

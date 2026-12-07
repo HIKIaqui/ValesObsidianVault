@@ -1,6 +1,22 @@
 {
   "recentFiles": [
     {
+      "basename": "Ficha - Chaga",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Monstro/Amaldiçoado/Menor/Ficha - Chaga.md"
+    },
+    {
+      "basename": "Chaga",
+      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Chaga.md"
+    },
+    {
+      "basename": "Esquecido",
+      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Esquecido.md"
+    },
+    {
+      "basename": "Torturado",
+      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Torturado.md"
+    },
+    {
       "basename": "Amálgama",
       "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Maior/Amálgama.md"
     },
@@ -183,22 +199,6 @@
     {
       "basename": "Contrato Aberto",
       "path": "01 - Lore Geral/Termos/Contrato Aberto.md"
-    },
-    {
-      "basename": "Fenda Vazada",
-      "path": "01 - Lore Geral/Termos/Sobrenatural/Fenda Vazada.md"
-    },
-    {
-      "basename": "Fenda Abortada",
-      "path": "01 - Lore Geral/Termos/Sobrenatural/Fenda Abortada.md"
-    },
-    {
-      "basename": "Âncora Onírica",
-      "path": "01 - Lore Geral/Termos/Sobrenatural/Âncora Onírica.md"
-    },
-    {
-      "basename": "Colisão",
-      "path": "01 - Lore Geral/Termos/Sobrenatural/Colisão.md"
     }
   ],
   "omittedPaths": [],
