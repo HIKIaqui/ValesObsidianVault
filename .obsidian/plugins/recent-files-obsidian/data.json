@@ -1,24 +1,84 @@
 {
   "recentFiles": [
     {
+      "basename": "Ficha - Bramador",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Bramador.md"
+    },
+    {
       "basename": "Ficha - Unicórnio de Freixo",
       "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Unicórnio de Freixo.md"
     },
     {
-      "basename": "Unicórnio de Freixo",
-      "path": "04 - Criaturas e Bestiário/Fera/Unicórnio de Freixo.md"
+      "basename": "Ficha - Tucho de Bico Amarelo",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Tucho de Bico Amarelo.md"
+    },
+    {
+      "basename": "Ficha - Tucho",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Tucho.md"
+    },
+    {
+      "basename": "Constituição",
+      "path": "13 - SISTEMA DE RPG/Atributos e Perícias/Constituição.md"
+    },
+    {
+      "basename": "Deslocamento",
+      "path": "13 - SISTEMA DE RPG/Combate/Deslocamento.md"
+    },
+    {
+      "basename": "Agilidade",
+      "path": "13 - SISTEMA DE RPG/Atributos e Perícias/Agilidade.md"
+    },
+    {
+      "basename": "Combate",
+      "path": "13 - SISTEMA DE RPG/Combate/Combate.md"
     },
     {
       "basename": "Ficha - Arraia de Tormenta",
       "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Arraia de Tormenta.md"
     },
     {
-      "basename": "Ficha - Bramador",
-      "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Bramador.md"
+      "basename": "Ficha - Cervo Saltoperfurador",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Cervo Saltoperfurador.md"
+    },
+    {
+      "basename": "Ficha - Lobo Selvagem",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Lobo Selvagem.md"
+    },
+    {
+      "basename": "Ficha - Lobo Selvagem Alfa",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Lobo Selvagem Alfa.md"
     },
     {
       "basename": "Ficha - Onçaclope",
       "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Onçaclope.md"
+    },
+    {
+      "basename": "Ficha - Tatu de Canhão",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Tatu de Canhão.md"
+    },
+    {
+      "basename": "Tatu de Canhão",
+      "path": "04 - Criaturas e Bestiário/Fera/Tatu de Canhão.md"
+    },
+    {
+      "basename": "Tucho",
+      "path": "04 - Criaturas e Bestiário/Fera/Tucho.md"
+    },
+    {
+      "basename": "Onçaclope",
+      "path": "04 - Criaturas e Bestiário/Fera/Onçaclope.md"
+    },
+    {
+      "basename": "Tucho de Bico Amarelo",
+      "path": "04 - Criaturas e Bestiário/Fera/Tucho de Bico Amarelo.md"
+    },
+    {
+      "basename": "Unicórnio de Freixo",
+      "path": "04 - Criaturas e Bestiário/Fera/Unicórnio de Freixo.md"
+    },
+    {
+      "basename": "Macaco Artilheiro",
+      "path": "04 - Criaturas e Bestiário/Fera/Macaco Artilheiro.md"
     },
     {
       "basename": "Lobo Selvagem Alfa",
@@ -29,16 +89,8 @@
       "path": "04 - Criaturas e Bestiário/Fera/Lobo Selvagem.md"
     },
     {
-      "basename": "Macaco Artilheiro",
-      "path": "04 - Criaturas e Bestiário/Fera/Macaco Artilheiro.md"
-    },
-    {
       "basename": "Cervo Saltoperfurador",
       "path": "04 - Criaturas e Bestiário/Fera/Cervo Saltoperfurador.md"
-    },
-    {
-      "basename": "Tatu de Canhão",
-      "path": "04 - Criaturas e Bestiário/Fera/Tatu de Canhão.md"
     },
     {
       "basename": "Bramador",
@@ -53,24 +105,8 @@
       "path": "04 - Criaturas e Bestiário/Fera/Arraia de Tormenta.md"
     },
     {
-      "basename": "Ficha - Cervo Saltoperfurador",
-      "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Cervo Saltoperfurador.md"
-    },
-    {
       "basename": "Graus de Perigo",
       "path": "13 - SISTEMA DE RPG/Mestre/Graus de Perigo.md"
-    },
-    {
-      "basename": "Onçaclope",
-      "path": "04 - Criaturas e Bestiário/Fera/Onçaclope.md"
-    },
-    {
-      "basename": "Tucho de Bico Amarelo",
-      "path": "04 - Criaturas e Bestiário/Fera/Tucho de Bico Amarelo.md"
-    },
-    {
-      "basename": "Tucho",
-      "path": "04 - Criaturas e Bestiário/Fera/Tucho.md"
     },
     {
       "basename": "Espírito",
@@ -163,42 +199,6 @@
     {
       "basename": "Caçador Novato Espadachim",
       "path": "04 - Criaturas e Bestiário/Humano/Caçador Novato Espadachim.md"
-    },
-    {
-      "basename": "Caçador Novato Arqueiro",
-      "path": "04 - Criaturas e Bestiário/Humano/Caçador Novato Arqueiro.md"
-    },
-    {
-      "basename": "Ficha - Guarda",
-      "path": "13 - SISTEMA DE RPG/Bestiário/Humano/Ficha - Guarda.md"
-    },
-    {
-      "basename": "Caçador Experiente",
-      "path": "04 - Criaturas e Bestiário/Humano/Caçador Experiente.md"
-    },
-    {
-      "basename": "Insectóide",
-      "path": "04 - Criaturas e Bestiário/Monstro/Insectóide/Insectóide.md"
-    },
-    {
-      "basename": "Bruxa da Penumbra",
-      "path": "04 - Criaturas e Bestiário/Monstro/Semi-Humano/Bruxa da Penumbra.md"
-    },
-    {
-      "basename": "Constructo",
-      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Constructo.md"
-    },
-    {
-      "basename": "Carrasco",
-      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Carrasco.md"
-    },
-    {
-      "basename": "Dragão",
-      "path": "04 - Criaturas e Bestiário/Monstro/Dragão/Dragão.md"
-    },
-    {
-      "basename": "Amaldiçoado",
-      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Amaldiçoado.md"
     }
   ],
   "omittedPaths": [],

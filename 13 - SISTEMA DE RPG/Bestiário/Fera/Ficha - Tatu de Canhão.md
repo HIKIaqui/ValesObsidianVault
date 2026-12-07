@@ -14,7 +14,7 @@ name: Tatu de Canhão
 tipo: Fera
 grau: 0
 hp: 10
-pe: Não informado no livro.
+pe: 0
 armadura: 3
 esquiva: 15
 atributos:

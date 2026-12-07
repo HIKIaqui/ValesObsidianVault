@@ -7,16 +7,11 @@ tags:
 statblock: inline
 ---
 
-
-## Ficha no RPG
-
-*Valores, perícias e ações sugeridos para uso em mesa.*
-
 ```statblock
 layout: Vales Bestiário
 name: Unicórnio de Freixo
 tipo: Fera
-grau: 0
+grau: 1
 hp: 20
 pe: 0
 armadura: 0
@@ -39,4 +34,7 @@ traits:
 actions:
 - name: Coice
   desc: Porrada | Precisão +0 | Dano 1d6 de Impacto | Crítico 20
+observacoes:
+- name: Criatura no mundo
+  desc: '[[Unicórnio de Freixo]]'
 ```

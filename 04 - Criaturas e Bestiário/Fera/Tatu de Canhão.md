@@ -1,9 +1,11 @@
 ---
 tags:
-- Fera
+  - Fera
+  - Grau0
 ---
 
 **Tipo:** Fera
+**Grau de Perigo:** 0
 
 # Descrição
 

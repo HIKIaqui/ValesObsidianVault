@@ -8,8 +8,8 @@ aliases:
   - Mira
 ---
 - **Acrobacia:** Manobras físicas, parkour, movimentos coordenados, equilíbrio. Também diminui o impacto do terreno no deslocamento.
-- **Arrancada:** Capacidade de se mover mais rápido, liberar muita energia em curto período de tempo, melhorando sua capacidade em corridas curtas. Também aumenta o valor de Deslocamento.
-- **Reflexos:** Reações rápidas. Também aumenta o valor da Esquiva. (Ver fórmula em Sistema de Combate)
+- **Arrancada:** Capacidade de se mover mais rápido, liberar muita energia em curto período de tempo, melhorando sua capacidade em corridas curtas. Também aumenta o valor de [[Deslocamento]].
+- **Reflexos:** Reações rápidas. Também aumenta o valor da [[Esquiva]]. (Fórmula na respectiva página)
 - **Furtividade:** Se esconder, agir sem ser notado.
 - **Técnica:** Perícia de combate preciso (facas, agulhas) e manuseamento de ferramentas precisas.
 - **Mira:** Perícia de combate a distância (arcos, bestas).

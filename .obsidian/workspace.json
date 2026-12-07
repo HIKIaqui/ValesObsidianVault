@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "4509724f8bf84da7",
+        "id": "ddb7ec989d05ca96",
         "type": "tabs",
         "children": [
           {
-            "id": "e7a7b303c61786dc",
+            "id": "83ec788b099813b5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Unicórnio de Freixo.md",
+                "file": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Bramador.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Ficha - Unicórnio de Freixo"
+              "title": "Ficha - Bramador"
             }
           }
         ]
@@ -297,34 +297,34 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "83ec788b099813b5",
   "lastOpenFiles": [
-    "04 - Criaturas e Bestiário/Fera/Unicórnio de Freixo.md",
     "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Unicórnio de Freixo.md",
+    "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Tucho de Bico Amarelo.md",
+    "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Tucho.md",
+    "13 - SISTEMA DE RPG/Atributos e Perícias/Constituição.md",
+    "13 - SISTEMA DE RPG/Combate/Deslocamento.md",
+    "13 - SISTEMA DE RPG/Atributos e Perícias/Agilidade.md",
+    "13 - SISTEMA DE RPG/Combate/Combate.md",
     "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Arraia de Tormenta.md",
     "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Bramador.md",
+    "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Cervo Saltoperfurador.md",
+    "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Lobo Selvagem.md",
+    "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Lobo Selvagem Alfa.md",
     "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Onçaclope.md",
+    "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Tatu de Canhão.md",
+    "04 - Criaturas e Bestiário/Fera/Tatu de Canhão.md",
+    "04 - Criaturas e Bestiário/Fera/Tucho.md",
+    "04 - Criaturas e Bestiário/Fera/Onçaclope.md",
+    "04 - Criaturas e Bestiário/Fera/Tucho de Bico Amarelo.md",
+    "04 - Criaturas e Bestiário/Fera/Unicórnio de Freixo.md",
+    "04 - Criaturas e Bestiário/Fera/Macaco Artilheiro.md",
     "04 - Criaturas e Bestiário/Fera/Lobo Selvagem Alfa.md",
     "04 - Criaturas e Bestiário/Fera/Lobo Selvagem.md",
-    "04 - Criaturas e Bestiário/Fera/Macaco Artilheiro.md",
     "04 - Criaturas e Bestiário/Fera/Cervo Saltoperfurador.md",
-    "04 - Criaturas e Bestiário/Fera/Tatu de Canhão.md",
     "04 - Criaturas e Bestiário/Fera/Bramador.md",
     "04 - Criaturas e Bestiário/Fera/Bico de Vidro.md",
     "04 - Criaturas e Bestiário/Fera/Arraia de Tormenta.md",
-    "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Cervo Saltoperfurador.md",
-    "13 - SISTEMA DE RPG/Mestre/Graus de Perigo.md",
-    "04 - Criaturas e Bestiário/Fera/Onçaclope.md",
-    "04 - Criaturas e Bestiário/Fera/Tucho de Bico Amarelo.md",
-    "04 - Criaturas e Bestiário/Fera/Tucho.md",
-    "04 - Criaturas e Bestiário/Espírito/Espírito.md",
-    "04 - Criaturas e Bestiário/Humano/Rato das Ruas.md",
-    "04 - Criaturas e Bestiário/Monstro/Constructo/A Garganta do Mundo.md",
-    "04 - Criaturas e Bestiário/Monstro/Constructo/Ent.md",
-    "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha-Unicórnio-de-Freixo.md",
-    "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha-Arraia-de-Tormenta.md",
-    "04 - Criaturas e Bestiário/Monstro/Constructo/Boneca.md",
-    "04 - Criaturas e Bestiário/Monstro/Constructo/Abominação.md",
     "04 - Criaturas e Bestiário/Monstro/Constructo/Pas",
     "06 - Personagens/Por Local/Vale Esquerdo/Turmalina",
     "06 - Personagens/Por Local/Vale Esquerdo/Safira/Posto Avançado Safira",

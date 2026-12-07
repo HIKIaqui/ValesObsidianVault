@@ -25,7 +25,7 @@ atributos:
 - 2
 - 0
 - 0
-- 0
+- 1
 pericias:
 - name: Perícias
   desc: |-
