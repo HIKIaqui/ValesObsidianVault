@@ -1,16 +1,44 @@
 {
   "recentFiles": [
     {
-      "basename": "Ficha - Bramador",
-      "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Bramador.md"
-    },
-    {
       "basename": "Ficha - Unicórnio de Freixo",
       "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Unicórnio de Freixo.md"
     },
     {
+      "basename": "Ficha - Rato das Ruas",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Humano/Ficha - Rato das Ruas.md"
+    },
+    {
+      "basename": "Ficha - Guarda",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Humano/Ficha - Guarda.md"
+    },
+    {
+      "basename": "Ficha - Caçador Novato Espadachim",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Humano/Ficha - Caçador Novato Espadachim.md"
+    },
+    {
+      "basename": "Ficha - Bandido",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Humano/Ficha - Bandido.md"
+    },
+    {
       "basename": "Ficha - Tucho de Bico Amarelo",
       "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Tucho de Bico Amarelo.md"
+    },
+    {
+      "basename": "Social",
+      "path": "13 - SISTEMA DE RPG/Atributos e Perícias/Social.md"
+    },
+    {
+      "basename": "Ficha - Caçador Novato Arqueiro",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Humano/Ficha - Caçador Novato Arqueiro.md"
+    },
+    {
+      "basename": "Ficha - Caçador Experiente",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Humano/Ficha - Caçador Experiente.md"
+    },
+    {
+      "basename": "Ficha - Bramador",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Bramador.md"
     },
     {
       "basename": "Ficha - Tucho",
@@ -171,34 +199,6 @@
     {
       "basename": "O Guarda",
       "path": "04 - Criaturas e Bestiário/Monstro/Constructo/O Guarda.md"
-    },
-    {
-      "basename": "Ficha - Passante",
-      "path": "13 - SISTEMA DE RPG/Bestiário/Monstro/Constructo/Ficha - Passante.md"
-    },
-    {
-      "basename": "13 - SISTEMA DE RPG",
-      "path": "13 - SISTEMA DE RPG/13 - SISTEMA DE RPG.md"
-    },
-    {
-      "basename": "Bestiário",
-      "path": "13 - SISTEMA DE RPG/Mestre/Bestiário.md"
-    },
-    {
-      "basename": "Ficha - Rato das Ruas",
-      "path": "13 - SISTEMA DE RPG/Bestiário/Humano/Ficha - Rato das Ruas.md"
-    },
-    {
-      "basename": "Monstro",
-      "path": "04 - Criaturas e Bestiário/Monstro/Monstro.md"
-    },
-    {
-      "basename": "Guarda",
-      "path": "04 - Criaturas e Bestiário/Humano/Guarda.md"
-    },
-    {
-      "basename": "Caçador Novato Espadachim",
-      "path": "04 - Criaturas e Bestiário/Humano/Caçador Novato Espadachim.md"
     }
   ],
   "omittedPaths": [],
