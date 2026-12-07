@@ -1,5 +1,3 @@
-# Bestiário
-
 Fichas de criaturas para o sistema de RPG dos Vales. Cada ficha contém um statblock com links para a criatura no mundo e para as regras mencionadas.
 
 - [[Graus de Perigo]]

@@ -16,9 +16,9 @@ grau: 2
 hp: 35
 pe: 6
 armadura: 0
-esquiva: 16
+esquiva: 15
 atributos:
-- 1
+- 2
 - 2
 - 0
 - 0
@@ -63,7 +63,7 @@ observacoes:
 
 ### Em combate
 
-A Chaga favorece alvos que já estão sangrando ou que carregam Ferimentos Permanentes. O bote já pode fazer a vítima sangrar. A primeira rasgada aproveita esse Sangramento e pode agravá-lo, deixando a próxima rasgada mais perigosa. Use o momento entre o bote e a próxima ação da Chaga para o grupo reagir e proteger o ferido.
+A Chaga se favorece de alvos que já estão sangrando ou que carregam Ferimentos Permanentes. O bote já pode fazer a vítima sangrar. A primeira rasgada aproveita esse Sangramento e pode agravá-lo, deixando a próxima rasgada mais perigosa. Use o momento entre o bote e a próxima ação da Chaga para o grupo reagir e proteger o ferido.
 
 ### Em investigações
 

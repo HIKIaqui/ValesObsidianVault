@@ -1,6 +1,66 @@
 {
   "recentFiles": [
     {
+      "basename": "Bestiário",
+      "path": "13 - SISTEMA DE RPG/Mestre/Bestiário.md"
+    },
+    {
+      "basename": "Ficha - Rato das Ruas",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Humano/Ficha - Rato das Ruas.md"
+    },
+    {
+      "basename": "Rato das Ruas",
+      "path": "04 - Criaturas e Bestiário/Humano/Rato das Ruas.md"
+    },
+    {
+      "basename": "Monstro",
+      "path": "04 - Criaturas e Bestiário/Monstro/Monstro.md"
+    },
+    {
+      "basename": "Guarda",
+      "path": "04 - Criaturas e Bestiário/Humano/Guarda.md"
+    },
+    {
+      "basename": "Caçador Novato Espadachim",
+      "path": "04 - Criaturas e Bestiário/Humano/Caçador Novato Espadachim.md"
+    },
+    {
+      "basename": "Caçador Novato Arqueiro",
+      "path": "04 - Criaturas e Bestiário/Humano/Caçador Novato Arqueiro.md"
+    },
+    {
+      "basename": "Ficha - Guarda",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Humano/Ficha - Guarda.md"
+    },
+    {
+      "basename": "Caçador Experiente",
+      "path": "04 - Criaturas e Bestiário/Humano/Caçador Experiente.md"
+    },
+    {
+      "basename": "Insectóide",
+      "path": "04 - Criaturas e Bestiário/Monstro/Insectóide/Insectóide.md"
+    },
+    {
+      "basename": "Bruxa da Penumbra",
+      "path": "04 - Criaturas e Bestiário/Monstro/Semi-Humano/Bruxa da Penumbra.md"
+    },
+    {
+      "basename": "Constructo",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Constructo.md"
+    },
+    {
+      "basename": "Carrasco",
+      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Carrasco.md"
+    },
+    {
+      "basename": "Dragão",
+      "path": "04 - Criaturas e Bestiário/Monstro/Dragão/Dragão.md"
+    },
+    {
+      "basename": "Amaldiçoado",
+      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Amaldiçoado.md"
+    },
+    {
       "basename": "Ficha - Chaga",
       "path": "13 - SISTEMA DE RPG/Bestiário/Monstro/Amaldiçoado/Menor/Ficha - Chaga.md"
     },
@@ -33,20 +93,12 @@
       "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Animador.md"
     },
     {
-      "basename": "Insectóide",
-      "path": "04 - Criaturas e Bestiário/Monstro/Insectóide/Insectóide.md"
-    },
-    {
       "basename": "O Guarda",
       "path": "04 - Criaturas e Bestiário/Monstro/Constructo/O Guarda.md"
     },
     {
       "basename": "Boneca",
       "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Boneca.md"
-    },
-    {
-      "basename": "Constructo",
-      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Constructo.md"
     },
     {
       "basename": "Dríade",
@@ -59,14 +111,6 @@
     {
       "basename": "Doppelganger",
       "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Doppelganger.md"
-    },
-    {
-      "basename": "Amaldiçoado",
-      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Amaldiçoado.md"
-    },
-    {
-      "basename": "Dragão",
-      "path": "04 - Criaturas e Bestiário/Monstro/Dragão/Dragão.md"
     },
     {
       "basename": "Fera",
@@ -155,50 +199,6 @@
     {
       "basename": "Contrato",
       "path": "99 - FileClasses/Contrato.md"
-    },
-    {
-      "basename": "Fada",
-      "path": "04 - Criaturas e Bestiário/Espírito/Fada.md"
-    },
-    {
-      "basename": "Corrompido",
-      "path": "04 - Criaturas e Bestiário/Espírito/Corrompido.md"
-    },
-    {
-      "basename": "Germinante",
-      "path": "04 - Criaturas e Bestiário/Espírito/Germinante.md"
-    },
-    {
-      "basename": "Lembrado",
-      "path": "04 - Criaturas e Bestiário/Espírito/Lembrado.md"
-    },
-    {
-      "basename": "Poltergeist",
-      "path": "04 - Criaturas e Bestiário/Espírito/Poltergeist.md"
-    },
-    {
-      "basename": "Yaga",
-      "path": "04 - Criaturas e Bestiário/Espírito/Yaga.md"
-    },
-    {
-      "basename": "Pseudo-Unicórnio",
-      "path": "04 - Criaturas e Bestiário/Monstro/Insectóide/Pseudo-Unicórnio.md"
-    },
-    {
-      "basename": "Kolsin Adulto",
-      "path": "04 - Criaturas e Bestiário/Monstro/Dragão/Kolsin Adulto.md"
-    },
-    {
-      "basename": "Testemunha da Culpa",
-      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Maior/Testemunha da Culpa.md"
-    },
-    {
-      "basename": "Outro Lado do Véu",
-      "path": "01 - Lore Geral/Termos/Sobrenatural/Outro Lado do Véu.md"
-    },
-    {
-      "basename": "Contrato Aberto",
-      "path": "01 - Lore Geral/Termos/Contrato Aberto.md"
     }
   ],
   "omittedPaths": [],

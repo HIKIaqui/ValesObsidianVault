@@ -15,7 +15,7 @@ tipo: Humano
 grau: 2
 afiliacao: Bandidos
 hp: 25
-pe: Não informado no livro.
+pe: 6
 armadura: 1
 esquiva: 24
 atributos:
@@ -40,9 +40,9 @@ actions:
 - name: Corte na Artéria
   desc: Técnica | Precisão 0 | Dano 2d6 | Crítico 17+ | Sangramento 2 (Res. 15)
 - name: Arremesso de Faca
-  desc: Mira | Precisão 0 | Dano 2d4 | Crítico 20
+  desc: 2 PE | Mira | Precisão -1 | Dano 2d6 | Crítico 20
 - name: Chute no Estômago
-  desc: Porrada | Precisão -1 | Dano 1d6 | Crítico 20 | Atordoado 1 (Res. 15)
+  desc: 2 PE | Porrada | Precisão -1 | Dano 1d6 | Crítico 20 | Atordoado 1 (Res. 15)
 fraquezas:
 - name: Observações
   desc: Não informadas no livro.
