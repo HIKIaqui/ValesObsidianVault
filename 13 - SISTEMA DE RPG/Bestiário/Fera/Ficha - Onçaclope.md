@@ -1,10 +1,10 @@
 ---
 aliases:
-- Ficha de Onçaclope
-- Onçaclope no RPG
+  - Ficha de Onçaclope
+  - Onçaclope no RPG
 tags:
-- Feras
-- Grau1
+  - Grau1
+  - Fera
 statblock: inline
 ---
 

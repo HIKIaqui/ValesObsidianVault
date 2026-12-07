@@ -1,3 +1,12 @@
+---
+aliases:
+  - Bramadores
+tags:
+  - Fera
+  - Grau4
+---
+**Tipo:** Fera
+**Grau de Perigo:** 4
 ## Descrição
 
 O Bramador é um molusco oceânico do tamanho de um navio. A concha cobre a parte superior do corpo e tem várias aberturas que amplificam o som produzido por um órgão próprio. Sob ela ficam tentáculos enormes, que aparecem com mais clareza quando o animal vira ou se debate. Na superfície, é possível confundir a concha com uma pequena ilha até vê-la avançar pela água.

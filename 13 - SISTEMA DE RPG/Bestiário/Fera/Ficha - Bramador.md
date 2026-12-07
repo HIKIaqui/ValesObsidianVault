@@ -1,12 +1,12 @@
 ---
 aliases:
-- Bramador
-- Bramadores
-- Ficha do Bramador
-- Bramador no RPG
+  - Bramador
+  - Bramadores
+  - Ficha do Bramador
+  - Bramador no RPG
 tags:
-- Fera
-- Grau0
+  - Fera
+  - Grau4
 statblock: inline
 ---
 
@@ -14,7 +14,7 @@ statblock: inline
 layout: Vales Bestiário
 name: Bramador
 tipo: Fera
-grau: 0
+grau: 4
 hp: 160
 pe: 0
 armadura: 12
@@ -47,6 +47,6 @@ actions: []
 ```
 ## Nota para Mestres
 
-O Bramador é classificado como [[Graus de Perigo|Grau 0 - Inofensivo]]. Em uma travessia comum, a tripulação ouve o bramido, descobre de onde vem e muda de rumo para dar passagem. A situação muda quando o animal sofre dano suficiente para se debater. O impacto dos tentáculos depende de onde os navios estão em relação ao corpo. Uma embarcação encostada à concha pode ter o casco ou o mastro atingido enquanto outra, afastada, sente apenas o grito fazer a madeira vibrar.
+O Bramador é classificado como [[Graus de Perigo|Grau 4 - Calamidade]], porém, ainda assim não apresenta grande perigo para a maioria. Em uma travessia comum, a tripulação ouve o bramido, descobre de onde vem e muda de rumo para dar passagem. A situação muda quando o animal sofre dano suficiente para se debater. O impacto dos tentáculos depende de onde os navios estão em relação ao corpo. Uma embarcação encostada à concha pode ter o casco ou o mastro atingido enquanto outra, afastada, sente apenas o grito fazer a madeira vibrar.
 
 > Um marinheiro jura que viu um tentáculo subir da água e quebrar o mastro. O artilheiro lembra do disparo que veio imediatamente antes do grito. Quando a história chega ao porto, a maioria das pessoas só ouviu falar do tentáculo.

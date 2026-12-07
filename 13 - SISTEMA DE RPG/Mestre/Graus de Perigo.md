@@ -1,6 +1,12 @@
 ---
 aliases:
   - Grau de Perigo
+  - Grau 0 - Inofensivo
+  - Grau 1 - Moderado
+  - Grau 2 - Letal
+  - Grau 3 - Extremo
+  - Grau 4 - Calamidade
+  - Grau 5 - Apocalíptico
 ---
 
 # Graus de Perigo

@@ -1,10 +1,10 @@
 ---
 aliases:
-- Caolha
-- Onçaclopes
-- Caolhas
+  - Caolha
+  - Onçaclopes
+  - Caolhas
 tags:
-- Feras
+  - Fera
 ---
 
 **Nome popular:** Caolha  
