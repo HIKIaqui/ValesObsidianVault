@@ -11,10 +11,24 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Maior/Amálgama.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Amálgama"
             }
           }
         ]
@@ -285,6 +299,11 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Médio/Ressonante.md",
+    "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Médio/Espreitador.md",
+    "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Maior/Amálgama.md",
+    "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Animador.md",
+    "04 - Criaturas e Bestiário/Monstro/Insectóide/Insectóide.md",
     "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Chaga.md",
     "13 - SISTEMA DE RPG/Bestiário/Monstro/Amaldiçoado/Menor/Ficha - Chaga.md",
     "13 - SISTEMA DE RPG/Bestiário/Monstro/Amaldiçoado/Médio/Ficha - Chaga.md",
@@ -316,11 +335,6 @@
     "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista",
     "06 - Personagens/Por Local/Vale Esquerdo/Ametista",
     "06 - Personagens/Por Local/Vale Direito/Rubi/Fronteira com Penumbra Direita/Clove-e-Beto.md",
-    "01 - Lore Geral/Tradições/Caçadores/Batismo.md",
-    "01 - Lore Geral/Tradições/Caçadores/Assusta-Novato.md",
-    "06 - Personagens/Por Local/Rubi/Fronteira com Penumbra Direita/Clove-e-Beto.md",
-    "04 - Criaturas e Bestiário/Monstro/Semi-Humano/Ossudo.md",
-    "13 - SISTEMA DE RPG/Bestiário/Monstro/Semi-Humano/Ficha - Troll.md",
     "Homepage.canvas",
     "atlas-vtt/assets/thumbnails/Occultist_1791776616627_5kxhbm-9c341e03.webp",
     "atlas-vtt/assets/thumbnails/Assassin_1791776616615_pdvcg5-b998018b.webp",
