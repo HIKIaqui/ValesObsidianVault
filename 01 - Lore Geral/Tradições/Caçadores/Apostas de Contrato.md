@@ -1,4 +1,4 @@
-As apostas de contrato são um costume comum entre [[Caçadores]] que frequentam tavernas próximas aos postos da [[Guilda de Caçadores]].
+As apostas de contrato são um costume comum entre [[Caçadores|Caçadores]] que frequentam tavernas próximas aos postos da [[Guilda de Caçadores]].
 
 Quando um dos [[07 - Contratos|contratos]] disponíveis parece muito mais perigoso do que sua classificação oficial indica, caçadores veteranos podem marcá-lo informalmente como “Absurdamente Perigoso”. A marca não possui qualquer valor para a [[Guilda de Caçadores|Guilda]], mas serve como um aviso para os demais [[Caçadores]] e geralmente dá início às apostas.
 

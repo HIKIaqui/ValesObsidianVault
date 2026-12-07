@@ -1,6 +1,7 @@
 ---
 tags:
-- Espírito
+  - Espírito
+  - Grau1
 ---
 
 **Tipo:** Espírito

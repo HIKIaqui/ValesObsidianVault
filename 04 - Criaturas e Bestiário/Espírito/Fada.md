@@ -1,3 +1,8 @@
+---
+tags:
+  - Espírito
+---
+
 **Nome científico:** *Picsie enerffectus*
 **Tipo:** [[Espírito]]
 

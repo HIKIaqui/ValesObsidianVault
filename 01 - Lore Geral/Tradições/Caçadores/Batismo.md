@@ -1,0 +1,5 @@
+Entre [[Caçadores]], batismo é o primeiro [[07 - Contratos|Contrato]] do qual um caçador volta traumatizado. Pode acontecer logo no início da carreira ou depois de anos no ofício. Na [[Guilda de Caçadores|guilda]], fala-se disso como algo que acontece cedo ou tarde.
+
+O caçador pode ter passado horas achando que ia morrer ali e, mesmo assim, precisado decidir o que fazer. Pode ter escapado da morte várias vezes no mesmo dia, ouvido um amigo pedir ajuda sem conseguir chegar até ele ou passado a noite inteira sem saber quem do grupo ainda estava vivo. Dois caçadores podem voltar juntos do mesmo contrato e só um deles ter sido batizado ali. Cada um sabe o que viveu.
+
+Quem passou por isso é chamado de batizado. Os veteranos costumam tratar o batismo dos outros com um cuidado que surpreende quem só os conhece pelas brincadeiras da guilda. Muitas vezes, foi naquele contrato que o caçador perdeu os primeiros amigos que fez no ofício. Quando alguém diz “fui batizado em Limai”, pode ter um veterano à mesa que ainda se lembra de quem saiu junto. O resto da história fica a cargo de quem voltou.

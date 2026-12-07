@@ -8,7 +8,7 @@ tags:
 
 # Descrição
 
-O Pseudo-Unicórnio é um insectóide esguio de aproximadamente 1,5 metros de comprimento mais de 3 metros de altura, dotado de inúmeras pernas longas, um corpo extremamente flexível, uma probóscide afiada e um ferrão comprido projetado na extremidade do abdômen.
+O Pseudo-Unicórnio é um insectóide esguio de aproximadamente 1,5 metros de comprimento e mais de 3 metros de altura, dotado de inúmeras pernas longas, um corpo extremamente flexível, uma probóscide afiada e um ferrão comprido projetado na extremidade do abdômen.
 
 Quando está à espera de uma presa, comprime suas pernas em quatro conjuntos e arqueia o corpo até produzir a silhueta de um cavalo ou cervo. O abdômen se curva por cima das costas, formando aquilo que parece ser um pescoço e uma cabeça, enquanto o ferrão aponta para a frente como um único chifre.
 

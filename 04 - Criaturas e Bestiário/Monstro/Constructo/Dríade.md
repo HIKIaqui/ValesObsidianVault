@@ -1,4 +1,11 @@
-Tipo: Constructo
+---
+tags:
+  - Constructo
+aliases:
+  - Dríades
+---
+
+**Tipo:** Constructo
 
 Dríades são a evolução de uma [[Fada]], que ao reunir suficiente energia [[Elemental]] e de [[Mana]] forma um corpo físico, finalmente formando real consciência.
 
