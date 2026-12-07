@@ -1,16 +1,100 @@
 {
   "recentFiles": [
     {
+      "basename": "Bico de Vidro",
+      "path": "04 - Criaturas e Bestiário/Fera/Bico de Vidro.md"
+    },
+    {
+      "basename": "Bramador",
+      "path": "04 - Criaturas e Bestiário/Fera/Bramador.md"
+    },
+    {
+      "basename": "Ficha - Bramador",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Bramador.md"
+    },
+    {
+      "basename": "Espírito",
+      "path": "04 - Criaturas e Bestiário/Espírito/Espírito.md"
+    },
+    {
+      "basename": "Rato das Ruas",
+      "path": "04 - Criaturas e Bestiário/Humano/Rato das Ruas.md"
+    },
+    {
+      "basename": "A Garganta do Mundo",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/A Garganta do Mundo.md"
+    },
+    {
+      "basename": "Ficha - Arraia de Tormenta",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Arraia de Tormenta.md"
+    },
+    {
+      "basename": "Ent",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Ent.md"
+    },
+    {
+      "basename": "Boneca",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Boneca.md"
+    },
+    {
+      "basename": "Abominação",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Abominação.md"
+    },
+    {
+      "basename": "Passante",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Passante.md"
+    },
+    {
+      "basename": "Senhor da Floresta",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Senhor da Floresta.md"
+    },
+    {
+      "basename": "Remendado",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Remendado.md"
+    },
+    {
+      "basename": "Soldado de Cobre - M1",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Soldado de Cobre - M1.md"
+    },
+    {
+      "basename": "WIP Constructo Magnético",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/WIP Constructo Magnético.md"
+    },
+    {
+      "basename": "Dríade",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Dríade.md"
+    },
+    {
+      "basename": "Doppelganger",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Doppelganger.md"
+    },
+    {
+      "basename": "Broto",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Broto.md"
+    },
+    {
+      "basename": "Assistente Modular - A3",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Assistente Modular - A3.md"
+    },
+    {
+      "basename": "O Guarda",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/O Guarda.md"
+    },
+    {
+      "basename": "Ficha - Passante",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Monstro/Constructo/Ficha - Passante.md"
+    },
+    {
+      "basename": "13 - SISTEMA DE RPG",
+      "path": "13 - SISTEMA DE RPG/13 - SISTEMA DE RPG.md"
+    },
+    {
       "basename": "Bestiário",
       "path": "13 - SISTEMA DE RPG/Mestre/Bestiário.md"
     },
     {
       "basename": "Ficha - Rato das Ruas",
       "path": "13 - SISTEMA DE RPG/Bestiário/Humano/Ficha - Rato das Ruas.md"
-    },
-    {
-      "basename": "Rato das Ruas",
-      "path": "04 - Criaturas e Bestiário/Humano/Rato das Ruas.md"
     },
     {
       "basename": "Monstro",
@@ -93,36 +177,12 @@
       "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Animador.md"
     },
     {
-      "basename": "O Guarda",
-      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/O Guarda.md"
-    },
-    {
-      "basename": "Boneca",
-      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Boneca.md"
-    },
-    {
-      "basename": "Dríade",
-      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Dríade.md"
-    },
-    {
-      "basename": "Ent",
-      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Ent.md"
-    },
-    {
-      "basename": "Doppelganger",
-      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Doppelganger.md"
-    },
-    {
       "basename": "Fera",
       "path": "04 - Criaturas e Bestiário/Fera/Fera.md"
     },
     {
       "basename": "04 - Criaturas e Bestiário",
       "path": "04 - Criaturas e Bestiário/04 - Criaturas e Bestiário.md"
-    },
-    {
-      "basename": "Espírito",
-      "path": "04 - Criaturas e Bestiário/Espírito/Espírito.md"
     },
     {
       "basename": "Katsuo",
@@ -139,66 +199,6 @@
     {
       "basename": "Os Destinados",
       "path": "03 - Facções e Grupos/Grupos Religiosos/Os Destinados.md"
-    },
-    {
-      "basename": "Sem Rosto",
-      "path": "03 - Facções e Grupos/Cidade Secreta/Sem Rosto.md"
-    },
-    {
-      "basename": "Filhos da Carne",
-      "path": "03 - Facções e Grupos/Cidade Secreta/Filhos da Carne.md"
-    },
-    {
-      "basename": "Culto da Névoa",
-      "path": "03 - Facções e Grupos/Cidade Secreta/Culto da Névoa.md"
-    },
-    {
-      "basename": "Baixa Névoa",
-      "path": "03 - Facções e Grupos/Cidade Secreta/Baixa Névoa.md"
-    },
-    {
-      "basename": "Os Cadáveres em Limai",
-      "path": "07 - Contratos/Lado Esquerdo/Safira/Os Cadáveres em Limai/Os Cadáveres em Limai.md"
-    },
-    {
-      "basename": "O Predador de Oleon",
-      "path": "07 - Contratos/Lado Esquerdo/Safira/O Predador de Oleon/O Predador de Oleon.md"
-    },
-    {
-      "basename": "Nara",
-      "path": "06 - Personagens/Por Local/Vale Esquerdo/Citrino/Nara.md"
-    },
-    {
-      "basename": "Untitled",
-      "path": "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista/Bar do Destinlado/Untitled.md"
-    },
-    {
-      "basename": "Aron",
-      "path": "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Academia de Caçadores Ametista/Aron.md"
-    },
-    {
-      "basename": "Batismo",
-      "path": "01 - Lore Geral/Tradições/Caçadores/Batismo.md"
-    },
-    {
-      "basename": "Assusta-Novato",
-      "path": "01 - Lore Geral/Tradições/Caçadores/Assusta-Novato.md"
-    },
-    {
-      "basename": "Apostas de Contrato",
-      "path": "01 - Lore Geral/Tradições/Caçadores/Apostas de Contrato.md"
-    },
-    {
-      "basename": "Caçadores",
-      "path": "03 - Facções e Grupos/Caçadores de Monstros/Caçadores/Caçadores.md"
-    },
-    {
-      "basename": "07 - Contratos",
-      "path": "07 - Contratos/07 - Contratos.md"
-    },
-    {
-      "basename": "Contrato",
-      "path": "99 - FileClasses/Contrato.md"
     }
   ],
   "omittedPaths": [],
