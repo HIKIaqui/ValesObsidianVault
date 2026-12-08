@@ -63,19 +63,12 @@ Uma comunidade estabelecida no Vale Sombrio permaneceria exposta todos os dias. 
 Isso cria um ciclo de retroalimentação:
 
 1. O ambiente contamina os habitantes;
-    
 2. A contaminação intensifica emoções negativas;
-    
 3. Essas emoções produzem conflitos e sofrimento;
-    
 4. Sofrimento gera mais Maldição;
-    
 5. A contaminação aumenta;
-    
 6. Surgem surtos, mortes e novos Amaldiçoados;
-    
 7. A comunidade desaba por dentro.
-    
 
 Quanto maior o assentamento, maior a quantidade de pessoas expostas e maior o sofrimento produzido quando alguma coisa começa a dar errado. Uma tentativa de ocupação militar também sofre do mesmo problema: aumentar o número de soldados não elimina a ameaça e pode oferecer mais vítimas para alimentá-la.
 
@@ -93,21 +86,13 @@ O sofrimento produzido antes da guerra, as mortes durante a [[Batalha de Néxora
 Néxora continua atraindo expedições porque suas ruínas guardam:
 
 - Registros científicos;
-    
 - Equipamentos que os reinos atuais não sabem reproduzir;
-    
 - Laboratórios selados;
-    
 - Materiais raros;
-    
 - Protótipos;
-    
 - Informações sobre a fenda e o [[Projeto ONI]];
-    
-- Evidências sobre os experimentos de Malaquita;
-    
+- Evidências sobre os experimentos de [[02 - Malaquita|Malaquita]];
 - Criaturas e tecnologias que nunca deveriam ser recuperadas.
-    
 
 Não existe uma forma segura de explorar a cidade. Existem apenas rotas, equipamentos e limites de permanência que tornam determinadas incursões possíveis.
 
@@ -121,21 +106,13 @@ Como o Vale Sombrio divide os dois lados do Vale Luminoso, atravessá-lo pode re
 Uma expedição depende de:
 
 - Rotas previamente estudadas;
-    
 - Limites rígidos de permanência;
-    
 - Suprimentos suficientes para atrasos;
-    
 - Capacidade de identificar sintomas de contaminação;
-    
 - Procedimentos para retirar pessoas em surto;
-    
 - Destruição ou contenção de cadáveres;
-    
 - Equipamentos adequados ao bioma atravessado;
-    
 - Alguém capaz de reconhecer quando retornar é a única decisão sensata.
-    
 
 [[Guias]] são especialmente valiosos no Vale Sombrio. Cada região possui perigos próprios que dificilmente podem ser compreendidos apenas por mapas. O conhecimento de uma rota inclui não apenas onde caminhar, mas quanto tempo permanecer, quais sinais indicam alteração ambiental e que tipo de erro aquele lugar pune.
 
