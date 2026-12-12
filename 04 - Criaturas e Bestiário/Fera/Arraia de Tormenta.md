@@ -5,7 +5,6 @@ tags:
   - Fera
   - Grau0
 ---
-
 ## Descrição
 
 A Arraia de Tormenta é uma fera das serras. Tem o corpo achatado, nadadeiras largas e uma cauda comprida com filamentos que se abrem durante as tempestades. Vive muito e continua crescendo com a idade. É possível ver arraias pequenas e exemplares do tamanho de uma carroça saírem do mesmo cume. Entre as mais velhas, algumas ficam ainda maiores.

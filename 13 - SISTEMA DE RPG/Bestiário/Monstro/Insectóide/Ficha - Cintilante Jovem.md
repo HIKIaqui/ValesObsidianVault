@@ -14,9 +14,9 @@ name: Cintilante Jovem
 tipo: Insectóide
 grau: 1
 hp: 15
-pe: Não informado no livro.
-armadura: 2
-esquiva: 18
+pe: 4
+armadura: 1
+esquiva: 15
 atributos:
 - 0
 - 2
@@ -28,7 +28,6 @@ pericias:
   desc: |-
     - Reflexos +5
     - Acrobacia +5
-    - Furtividade +5
     - Força -5
 traits:
 - name: Escalador (Passiva)

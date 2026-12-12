@@ -17,6 +17,10 @@ Bramadores vivem nas profundezas do oceano e sobem à superfície para acasalar.
 
 Uma vez na superfície, o Bramador ocupa espaço suficiente para obrigar barcos a desviar. Normalmente ignora a embarcação, os marinheiros e a maior parte do que fazem. Se sofrer um ferimento grave, emite um grito agudo de dor. A vibração faz o casco e o convés tremerem. Enquanto se debate, pode acertar navios próximos com os tentáculos por reflexo. Depois, mergulha para fugir.
 
+## Histórias
+
+O Bramador é uma das grandes causas de histórias de ocorrências de Krakens.
+
 ## Ficha no RPG
 
 [[13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Bramador|Ficha - Bramador]]

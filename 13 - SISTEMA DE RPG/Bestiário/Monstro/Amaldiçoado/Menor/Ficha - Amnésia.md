@@ -12,15 +12,16 @@ statblock: inline
 layout: Vales Bestiário
 name: Amnésia
 tipo: Amaldiçoado
-hp: 25
+grau: 2
+hp: 30
 pe: 3
 armadura: 0
-esquiva: 10
+esquiva: 15
 atributos:
-- 1
 - 2
-- 1
-- 1
+- 0
+- 0
+- 0
 - 0
 pericias:
 - name: Perícias
@@ -42,8 +43,10 @@ traits:
     em Esquecidos.
 actions:
 - name: Feixe de Descontinuidade
-  desc: Mira | Alcance 3 | 2d4 Maldição | Ao acertar, o alvo testa Vontade (Dif. 15). Se falhar, recebe [[Ruptura
+  desc: Mira | Alcance 3 | Precisão +1 | 2d4 Maldição | Ao acertar, o alvo testa Vontade (Dif. 15). Se falhar, recebe [[Ruptura
     Cognitiva]].
+- name: Mordida Podre
+  desc: Porrada | Precisão 0 | 2d4 Perfurante
 fraquezas:
 - name: Queima com Fogo
   desc: Sofre +1 Dado de Dano de Calor. Amnésias reduzidas a 0 PV por Dano de Calor não ativam **Existência Odiosa**.

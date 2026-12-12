@@ -5,9 +5,9 @@ Ao criar um personagem, defina classe, atributos, bônus de perícias, caracter�
 ## Atributos e Perícias
 
 - Comece com **0** em todos os [[Atributos e Perícias|Atributos]].
-- Distribua **8 pontos**, até o máximo de **3 pontos em um Atributo** na criação.
+- Distribua **6 pontos**, até o máximo de **3 pontos em um Atributo** na criação.
 - Para cada ponto designado em um Atributo, selecione uma Perícia relacionada para receber **+5 de bônus**.
-- Escolha **4 Perícias com penalidade de -5**.
+- Escolha **3 Perícias com penalidade de -5**.
 
 ## Classe e Características
 

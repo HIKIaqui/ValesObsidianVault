@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/06 - Rio Eterno/06 - Rio Eterno.md",
+                "file": "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera/Véspera.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "06 - Rio Eterno"
+              "title": "Véspera"
             }
           }
         ]
@@ -297,8 +297,23 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "ebd891c6986a5655",
   "lastOpenFiles": [
+    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Academia de Caçadores Ametista.md",
+    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Reino de Ametista.md",
+    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera/Véspera.md",
+    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera/Cordilheira-dos-Pregadores-Ametista.md",
+    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Bar do Destinlado.md",
+    "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista/Véspera/Padre de Véspera.md",
+    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/02 - Citrino/Reino de Citrino/Reino de Citrino.md",
+    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/02 - Citrino/Reino de Citrino/Cordilheira-dos-Pregadores-Citrino.md",
+    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera/Vespera.md",
+    "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista/Véspera",
+    "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista/Sem título.md",
+    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera",
+    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/02 - Citrino/02 - Citrino.md",
+    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/01 - Ametista.md",
+    "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/06 - Rio Eterno/06 - Rio Eterno.md",
     "98 - Dev/HunterAcademyManager_Databases.md",
     "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/02 - Vale Sombrio.md",
     "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/01 - Deserto das Cinzas/01 - Deserto das Cinzas.md",
@@ -307,24 +322,11 @@
     "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/04 - Safira/Reino de Safira/Reino de Safira.md",
     "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/04 - Safira/Instalações de Malaquita/A1 2M/1 - Entrada/O elevador.md",
     "01 - Lore Geral/Termos/Popular/Magistrados do Conselho de Citrino.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/02 - Citrino/Reino de Citrino/Reino de Citrino.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/02 - Citrino/02 - Citrino.md",
     "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Unicórnio de Freixo.md",
     "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Tucho de Bico Amarelo.md",
     "13 - SISTEMA DE RPG/Bestiário/Humano/Ficha - Rato das Ruas.md",
     "13 - SISTEMA DE RPG/Bestiário/Humano/Ficha - Guarda.md",
     "13 - SISTEMA DE RPG/Bestiário/Humano/Ficha - Caçador Novato Espadachim.md",
-    "13 - SISTEMA DE RPG/Bestiário/Humano/Ficha - Bandido.md",
-    "13 - SISTEMA DE RPG/Atributos e Perícias/Social.md",
-    "13 - SISTEMA DE RPG/Bestiário/Humano/Ficha - Caçador Novato Arqueiro.md",
-    "13 - SISTEMA DE RPG/Bestiário/Humano/Ficha - Caçador Experiente.md",
-    "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Bramador.md",
-    "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Tucho.md",
-    "13 - SISTEMA DE RPG/Atributos e Perícias/Constituição.md",
-    "13 - SISTEMA DE RPG/Combate/Deslocamento.md",
-    "13 - SISTEMA DE RPG/Atributos e Perícias/Agilidade.md",
-    "13 - SISTEMA DE RPG/Combate/Combate.md",
-    "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Arraia de Tormenta.md",
     "04 - Criaturas e Bestiário/Monstro/Constructo/Pas",
     "06 - Personagens/Por Local/Vale Esquerdo/Turmalina",
     "06 - Personagens/Por Local/Vale Esquerdo/Safira/Posto Avançado Safira",
@@ -333,8 +335,6 @@
     "06 - Personagens/Por Local/Vale Esquerdo/Citrino",
     "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista/Bar do Destinlado",
     "06 - Personagens/Por Local/Vale Direito/Diamante",
-    "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Academia de Caçadores Ametista",
-    "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista",
     "Homepage.canvas",
     "atlas-vtt/assets/thumbnails/Occultist_1791776616627_5kxhbm-9c341e03.webp",
     "atlas-vtt/assets/thumbnails/Assassin_1791776616615_pdvcg5-b998018b.webp",

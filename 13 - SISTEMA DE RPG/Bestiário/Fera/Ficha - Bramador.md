@@ -39,7 +39,7 @@ traits:
   desc: |-
     1x por cena. Na primeira vez que perder um total de 40 PV na cena, o Bramador solta um grito agudo e se debate.
     Criaturas no Alcance 4, medido a partir da borda do corpo do Bramador, testam Resistência (Dif. 20).
-    Em caso de falha, sofrem 2d6 de Dano de Impacto e Atordoamento 1. O grito faz estruturas próximas vibrarem.
+    Em caso de falha, sofrem 2d10 de Dano de Impacto e Atordoamento 1. O grito faz estruturas próximas vibrarem.
     Ao se debater, seus tentáculos podem atingir embarcações ao alcance. Em seguida, ele começa a mergulhar.
 actions: []
 observacoes:
