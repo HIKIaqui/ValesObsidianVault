@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "13 - SISTEMA DE RPG/Pactos/Fendas no Sistema.md",
+                "file": "06 - Personagens/Entidades Oníricas/Inevitáveis/A Peste.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Fendas no Sistema"
+              "title": "A Peste"
             }
           }
         ]
@@ -269,6 +269,22 @@
           }
         ],
         "currentTab": 13
+      },
+      {
+        "id": "8a5585bad8b55861",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d96572184918b839",
+            "type": "leaf",
+            "state": {
+              "type": "fantasy-statblocks-creature-pane",
+              "state": {},
+              "icon": "skull",
+              "title": "Combatant"
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
@@ -299,9 +315,10 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "13 - SISTEMA DE RPG/Pactos/Pactos.md",
     "13 - SISTEMA DE RPG/Pactos/Fendas no Sistema.md",
+    "conflict-files-obsidian-git.md",
     "06 - Personagens/Entidades Oníricas/Inevitáveis/Presságio.md",
+    "13 - SISTEMA DE RPG/Pactos/Pactos.md",
     "06 - Personagens/Entidades Oníricas/Inevitáveis/O Mestre.md",
     "06 - Personagens/Entidades Oníricas/Inevitáveis/A Peste.md",
     "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/03 - Floresta dos Lamentos/03 - Floresta dos Lamentos.md",
@@ -327,7 +344,6 @@
     "98 - Dev/HunterAcademyManager_Databases.md",
     "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/02 - Vale Sombrio.md",
     "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/01 - Deserto das Cinzas/01 - Deserto das Cinzas.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/04 - Safira/Vilarejo de Oleon.md",
     "04 - Criaturas e Bestiário/Monstro/Constructo/Pas",
     "06 - Personagens/Por Local/Vale Esquerdo/Turmalina",
     "06 - Personagens/Por Local/Vale Esquerdo/Safira/Posto Avançado Safira",

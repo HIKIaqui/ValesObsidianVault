@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "A Peste",
+      "path": "06 - Personagens/Entidades Oníricas/Inevitáveis/A Peste.md"
+    },
+    {
       "basename": "Fendas no Sistema",
       "path": "13 - SISTEMA DE RPG/Pactos/Fendas no Sistema.md"
     },
@@ -9,16 +13,8 @@
       "path": "13 - SISTEMA DE RPG/Pactos/Pactos.md"
     },
     {
-      "basename": "Presságio",
-      "path": "06 - Personagens/Entidades Oníricas/Inevitáveis/Presságio.md"
-    },
-    {
       "basename": "O Mestre",
       "path": "06 - Personagens/Entidades Oníricas/Inevitáveis/O Mestre.md"
-    },
-    {
-      "basename": "A Peste",
-      "path": "06 - Personagens/Entidades Oníricas/Inevitáveis/A Peste.md"
     },
     {
       "basename": "03 - Floresta dos Lamentos",
@@ -195,10 +191,6 @@
     {
       "basename": "Bruxa da Penumbra",
       "path": "04 - Criaturas e Bestiário/Monstro/Semi-Humano/Bruxa da Penumbra.md"
-    },
-    {
-      "basename": "Constructo",
-      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Constructo.md"
     }
   ],
   "omittedPaths": [],
