@@ -1246,5 +1246,9 @@ Parte dos objetos relacionados ao Rei dos Vermes foi selada no Cofre de Diamante
 ---
 # Spoiler
 
-Derrotou o [[A Peste|Rei dos Vermes]] firmando um contrato com o mesmo. 
-"A Peste não poderia agir diretamente sob o Véu Comum até a morte dele ocorrer. Em troca, A Peste poderia agir sob seu corpo a partir da"
+Derrotou o [[A Peste|Rei dos Vermes]] firmando um contrato com o mesmo:
+"A Peste não pode agir diretamente sob o Véu Comum até a morte do [[Rei Drummond]] ocorrer. Em troca, A Peste poderia agir livremente sob seu corpo e de toda a sua linhagem a partir de agora."
+Um contrato relativamente fácil para [[A Peste]] aceitar, dado que bastaria matar o Rei e continuar o que queria fazer. 
+
+Porém, firmou outro contrato no momento da sua morte com o [[Presságio|Cavaleiro da Morte]], para interromper os planos do [[A Peste|Cavaleiro da Peste]], o próprio [[A Peste|Rei dos Vermes]]. Em troca, a morte aceitou menos que o comum, dado que o pedido era para o futuro de outra pessoa, algo incomum de se desejar antes de morrer. Ainda assim, o contrato foi:
+"Violet deve ser protegida contra a Peste."
