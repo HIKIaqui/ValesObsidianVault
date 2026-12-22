@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "06 - Personagens/Entidades Oníricas/Inevitáveis/A Peste.md",
+                "file": "06 - Personagens/Lendários/Mortos/Drummond de Diamante.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,35 +28,10 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "A Peste"
-            }
-          },
-          {
-            "id": "17a4267236229ed6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "06 - Personagens/Entidades Oníricas/Inevitáveis/A Peste.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "A Peste"
+              "title": "Drummond de Diamante"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -338,10 +313,15 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "17a4267236229ed6",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "06 - Personagens/Entidades Oníricas/Inevitáveis/O Mestre.md",
+    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Academia de Caçadores Ametista.md",
+    "06 - Personagens/Lendários/Mortos/Drummond de Diamante.md",
     "06 - Personagens/Entidades Oníricas/Inevitáveis/A Peste.md",
+    "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Academia de Caçadores Ametista/Academia de Caçadores Ametista.md",
+    "09 - Cronologia e História/Cronologia dos Vales/2 - Era da Ruptura/Eventos Principais/3 - Fim/Descoberta do Rei dos Vermes.md",
+    "06 - Personagens/Entidades Oníricas/Entidades Oníricas.md",
+    "06 - Personagens/Entidades Oníricas/Inevitáveis/O Mestre.md",
     "06 - Personagens/Entidades Oníricas/Inevitáveis/Presságio.md",
     "conflict-files-obsidian-git.md",
     "13 - SISTEMA DE RPG/Pactos/Fendas no Sistema.md",
@@ -353,7 +333,6 @@
     "13 - SISTEMA DE RPG/Pactos",
     "10 - Itens, Artefatos, Tecnologia/Armas/Bracelete de Disparo.md",
     "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera/Véspera.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Academia de Caçadores Ametista.md",
     "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Reino de Ametista.md",
     "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera/Cordilheira-dos-Pregadores-Ametista.md",
     "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Bar do Destinlado.md",
@@ -365,10 +344,6 @@
     "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista/Sem título.md",
     "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera",
     "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/02 - Citrino/02 - Citrino.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/01 - Ametista.md",
-    "98 - Dev/HunterAcademyManager_Databases.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/02 - Vale Sombrio.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/01 - Deserto das Cinzas/01 - Deserto das Cinzas.md",
     "04 - Criaturas e Bestiário/Monstro/Constructo/Pas",
     "06 - Personagens/Por Local/Vale Esquerdo/Turmalina",
     "06 - Personagens/Por Local/Vale Esquerdo/Safira/Posto Avançado Safira",

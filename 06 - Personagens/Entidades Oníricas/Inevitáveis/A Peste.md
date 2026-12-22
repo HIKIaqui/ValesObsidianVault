@@ -77,7 +77,6 @@ O acordo exige o consentimento das duas partes, como em outros [[Pactos|pactos]]
 > Pode afetar regiões inteiras por meio de doença, infestação e fenômenos oníricos. O contato com uma pessoa só pode ser íntimo o bastante para parecer uma amizade.
 
 ---
-
 ## Exemplos de Manifestações
 
 - Em *Violet de…*, capítulo 26, Violet o encontra em um cenário onírico. Ele já sabe seu nome e fala com a naturalidade de quem chamou alguém apenas para conversar. Ela sai do encontro sabendo como ele se apresenta.

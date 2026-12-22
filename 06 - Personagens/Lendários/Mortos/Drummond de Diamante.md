@@ -69,7 +69,6 @@ Morreu antes de encontrá-la.
 - Carisma discreto, baseado mais em confiança do que em espetáculo
     
 - Dificuldade em separar o homem da função de rei
-    
 
 ## **Defeitos / Vulnerabilidades:**
 
@@ -88,7 +87,6 @@ Morreu antes de encontrá-la.
 - Acreditava que suportar tudo sozinho protegia os outros
     
 - Criou um reino dependente demais de sua presença
-    
 
 ## **Coisas que amava:**
 
@@ -111,7 +109,6 @@ Morreu antes de encontrá-la.
 - Objetos simples criados pelo sangue real de Diamante
     
 - Crianças que não sabiam quem ele era e falavam com ele normalmente
-    
 
 ## **Coisas que odiava:**
 
@@ -134,7 +131,6 @@ Morreu antes de encontrá-la.
 - Perder o controle de uma situação
     
 - Ser obrigado a escolher entre dever público e vida pessoal
-    
 
 ## **Maior Virtude:**
 
@@ -174,7 +170,7 @@ Foi acreditar que amor silencioso ainda era suficiente.
     
 - Costumava perguntar “O que não me contaram?” após ouvir qualquer relatório positivo demais.
     
-- Memorava nomes de soldados, servos e trabalhadores que encontrava repetidamente.
+- Memorizava nomes de soldados, servos e trabalhadores que encontrava repetidamente.
     
 - Diante de más notícias, respirava fundo uma única vez antes de começar a tomar decisões.
     
@@ -195,10 +191,7 @@ Foi acreditar que amor silencioso ainda era suficiente.
     
 - “Se todos concordaram rápido demais, alguém deixou de falar.”
     
-- “Não matei a Praga. Apenas convenci-a a esperar.”
-    
-- “Eu resolvo isso depois.”
-    
+- “Não matei [[A Peste|A Praga]]. Apenas convenci-a a esperar.”
 
 ---
 
@@ -212,13 +205,13 @@ Assumiu o trono de [[04 - Diamante|Diamante]] no ano **700**, herdando um reino 
 
 Durante os primeiros anos de reinado, fortaleceu as estradas internas, os sistemas de armazenamento, a guarda real e a comunicação entre Lamdelion e territórios afastados. Também buscou reduzir a dependência direta de Diamante em relação a Rubi e Safira.
 
-A [[Batalha das Cinzas]], a queda de Néxora e a criação do [[Vale Sombrio]] mudaram completamente o equilíbrio dos Vales. Drummond respondeu à catástrofe reorganizando Diamante para uma realidade em que guerras tradicionais deixavam de ser a única ameaça existente.
+A [[Batalha das Cinzas]], a queda de Néxora e a criação do [[02 - Vale Sombrio|Vale Sombrio]] mudaram completamente o equilíbrio dos Vales. Drummond respondeu à catástrofe reorganizando Diamante para uma realidade em que guerras tradicionais deixavam de ser a única ameaça existente.
 
 Criou protocolos para evacuação, contenção de criaturas, armazenamento de alimentos e mobilização militar. Fortaleceu relações com caçadores sem permitir que a Guilda assumisse controle completo sobre o reino.
 
-Durante a [[Era do Vazio]], Diamante tornou-se um dos poucos reinos vistos como realmente estáveis. Essa estabilidade atraiu comércio, refugiados, especialistas e famílias nobres buscando proteção.
+Durante a [[3 - Era do Vazio|Era do Vazio]], Diamante tornou-se um dos poucos reinos vistos como realmente estáveis. Essa estabilidade atraiu comércio, refugiados, especialistas e famílias nobres buscando proteção.
 
-Entre **733 e 738**, a expansão do [[Rei dos Vermes]] ameaçou regiões inteiras. A criatura não funcionava como um exército ou monstro comum. Seu avanço era acompanhado por doença, infestação, colapso social e fenômenos oníricos.
+Entre **733 e 738**, a expansão do [[A Peste|Rei dos Vermes]] ameaçou regiões inteiras. A criatura não funcionava como um exército ou monstro comum. Seu avanço era acompanhado por doença, infestação, colapso social e fenômenos oníricos.
 
 Drummond liderou a resposta contra a entidade.
 
@@ -240,9 +233,9 @@ Ele começou a preparar uma forma de reconhecer a filha com segurança.
 
 Não teve tempo.
 
-Drummond morreu em 754. Sua morte encerrou a [[Era do Vazio]], desestabilizou Diamante e coincidiu com o retorno do Rei dos Vermes.
+Drummond morreu em 754. Sua morte encerrou a [[3 - Era do Vazio|Era do Vazio]], desestabilizou Diamante e coincidiu com o retorno do Rei dos Vermes.
 
-Diante do colapso político e do risco de Violet ser encontrada, Scarlet levou a filha até a [[Academia de Caçadores de Ametista]]. Sabia que [[Aron de Ametista]], diretor da instituição, cuidaria dela.
+Diante do colapso político e do risco de Violet ser encontrada, Scarlet levou a filha até a [[02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Academia de Caçadores Ametista|Academia de Caçadores Ametista]]. Sabia que [[Aron de Ametista]], diretor da instituição, cuidaria dela.
 
 Violet foi deixada diante da academia sem conhecer sua origem.
 
