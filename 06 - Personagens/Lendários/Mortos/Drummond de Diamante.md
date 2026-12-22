@@ -136,7 +136,7 @@ Morreu antes de encontrá-la.
 
 Drummond aceitava pessoalmente a responsabilidade pelas decisões que tomava.
 
-Não colocava a culpa em conselheiros, generais, condições inesperadas ou divindades. Quando algo dava errado, tratava o fracasso como responsabilidade da Coroa — e, enquanto usava a Coroa, isso significava responsabilidade dele.
+Não colocava a culpa em conselheiros, generais, condições inesperadas ou divindades. Quando algo dava errado, tratava o fracasso como responsabilidade da Coroa, e, enquanto usava a Coroa, isso significava responsabilidade dele.
 
 ## **Maior Falha:**
 
@@ -175,7 +175,6 @@ Foi acreditar que amor silencioso ainda era suficiente.
 - Diante de más notícias, respirava fundo uma única vez antes de começar a tomar decisões.
     
 - Com Scarlet, abandonava a linguagem formal e permitia-se fazer comentários secos ou ironias.
-    
 
 **Frases típicas:**
 
@@ -1118,7 +1117,6 @@ Pinturas removem:
 - **Fragmento da Contenção:** objeto utilizado durante a primeira derrota do Rei dos Vermes.
     
 - **Mapa das Zonas Perdidas:** mostra regiões sacrificadas e locais onde partes da Praga permaneceram.
-    
 
 ## **Destino dos pertences após seu desaparecimento ou morte:**
 
@@ -1140,7 +1138,7 @@ Parte dos objetos relacionados ao Rei dos Vermes foi selada no Cofre de Diamante
 
 ## **Registros confiáveis:**
 
-- Relatórios militares originais da campanha contra a Praga
+- Relatórios militares originais da campanha contra [[A Peste|A Praga]]
     
 - Atas privadas do conselho de Diamante
     
@@ -1156,8 +1154,7 @@ Parte dos objetos relacionados ao Rei dos Vermes foi selada no Cofre de Diamante
     
 - Scarlet
     
-- O próprio Rei dos Vermes, embora suas palavras jamais devam ser aceitas sem suspeita
-    
+- O próprio [[A Peste|Rei dos Vermes]], embora suas palavras jamais devam ser aceitas sem suspeita
 
 ## **Registros duvidosos:**
 
@@ -1222,9 +1219,7 @@ Parte dos objetos relacionados ao Rei dos Vermes foi selada no Cofre de Diamante
     
 - Sua tragédia é ter acreditado que sempre existiria tempo para resolver a vida pessoal depois da próxima crise.
     
-- Scarlet não deve ser tratada apenas como “amante do rei”. Ela era uma relação real e uma das únicas pessoas capazes de confrontá-lo.
-    
-- A diferença de poder entre rei e mulher comum deve ser considerada, mas a relação precisa ser apresentada como consciente e genuinamente recíproca.
+- Scarlet não deve ser tratada apenas como “amante do rei”. Ela era uma relação real e uma das únicas pessoas capazes de confrontá-lo. A diferença de poder entre rei e mulher comum deve ser considerada, mas a relação precisa ser apresentada como consciente e genuinamente recíproca.
     
 - Drummond era excelente em cuidar de populações e péssimo em cuidar de indivíduos próximos.
     
@@ -1245,3 +1240,11 @@ Parte dos objetos relacionados ao Rei dos Vermes foi selada no Cofre de Diamante
 - A ausência de um sucessor não foi falta de planejamento político. Foi a única área em que Drummond deixou sentimentos interferirem, adiando repetidamente a decisão.
     
 - Seu maior legado não é ter derrotado a Praga. É ter comprado anos suficientes para Violet crescer antes de precisar enfrentá-la.
+
+
+
+---
+# Spoiler
+
+Derrotou o [[A Peste|Rei dos Vermes]] firmando um contrato com o mesmo. 
+"A Peste não poderia agir diretamente sob o Véu Comum até a morte dele ocorrer. Em troca, A Peste poderia agir sob seu corpo a partir da"

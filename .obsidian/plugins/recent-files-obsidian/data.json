@@ -5,6 +5,14 @@
       "path": "06 - Personagens/Lendários/Mortos/Drummond de Diamante.md"
     },
     {
+      "basename": "13 - SISTEMA DE RPG",
+      "path": "13 - SISTEMA DE RPG/13 - SISTEMA DE RPG.md"
+    },
+    {
+      "basename": "Pactos",
+      "path": "13 - SISTEMA DE RPG/Pactos/Pactos.md"
+    },
+    {
       "basename": "Academia de Caçadores Ametista",
       "path": "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Academia de Caçadores Ametista.md"
     },
@@ -35,10 +43,6 @@
     {
       "basename": "Fendas no Sistema",
       "path": "13 - SISTEMA DE RPG/Pactos/Fendas no Sistema.md"
-    },
-    {
-      "basename": "Pactos",
-      "path": "13 - SISTEMA DE RPG/Pactos/Pactos.md"
     },
     {
       "basename": "03 - Floresta dos Lamentos",
@@ -195,10 +199,6 @@
     {
       "basename": "Caçador Novato Espadachim",
       "path": "04 - Criaturas e Bestiário/Humano/Caçador Novato Espadachim.md"
-    },
-    {
-      "basename": "Caçador Novato Arqueiro",
-      "path": "04 - Criaturas e Bestiário/Humano/Caçador Novato Arqueiro.md"
     }
   ],
   "omittedPaths": [],
