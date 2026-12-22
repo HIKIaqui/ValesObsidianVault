@@ -4,8 +4,6 @@ aliases:
   - Fendas Menores
   - Fenda Menor
 ---
-# Fendas no Sistema
-
 Uma fenda menor é uma abertura entre o [[Véu Comum]] e o [[Onírico]]. Ela pode servir de ponte para estabelecer contato com uma [[Entidades Oníricas|Entidade Onírica]] e negociar um [[Pactos|pacto]].
 
 ## Onde procurar

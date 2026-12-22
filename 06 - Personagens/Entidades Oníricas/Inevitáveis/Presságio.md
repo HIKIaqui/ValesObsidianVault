@@ -7,7 +7,7 @@ tags:
 ---
 # Presságio
 
-**Tipo** — Existencial  
+**Tipo** - Existencial  
 **Origem emocional** — O medo da própria morte e a angústia de perceber que ela está próxima.  
 **Manifestação no Véu Comum** — Um velho pálido que observa à distância.  
 **Cavaleiro** — Morte.
