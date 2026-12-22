@@ -7,6 +7,7 @@ aliases:
 **Origem Emocional:** Injustiça, falta de controle, frustração, caos sem sentido, guerra.
 **Alcance:** Além do Véu
 **Manifestação no Véu:** Os Jogos
+**Cavaleiro:** Guerra.
 
 ---
 
