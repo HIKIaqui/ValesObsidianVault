@@ -4,8 +4,6 @@ aliases:
   - 02 - Ágata
 ---
 #Região 
-# **Resumo**
-
 ## **Visão Geral**
 
 Ágata é um reino desértico e espiritual situado à beira do Vale Sombrio.
@@ -294,3 +292,4 @@ Lista com links para páginas:
 - A maioria tem parentes que desapareceram no Vale Sombrio.
 - O povo raramente grita, para não atrair entidades.
 - Rituais de luto envolvem silêncio absoluto.
+- Em Ágata, costuma caber aos avós ensinar os netos a encerrar um chamado vindo de uma fenda. Se uma voz tentar conversar com eles, devem dizer “Eu não tenho interesse. Quero que você vá embora” e repetir a frase até ela se calar. A entidade pode mudar a oferta, pedir uma explicação ou tentar assustá-los. Qualquer pacto exige o consentimento das duas partes, e a maioria das entidades logo perde a paciência diante de uma recusa repetida. É um dos primeiros cuidados com o Onírico que se aprende em casa.

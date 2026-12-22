@@ -7,7 +7,7 @@ Precisão: 0 em corpo a corpo | −2 em outras distâncias
 Capacidade: 1  
 Condição: −1
 
-Disparo (Ação Livre) — Pode disparar se estiver carregado e destravado. Cada bracelete equipado pode disparar separadamente, inclusive no mesmo turno.
+Disparo (Ação Livre) – Pode disparar se estiver carregado e destravado. Cada bracelete equipado pode disparar separadamente, inclusive no mesmo turno.
 
 Trava – Remover o pino é uma ação livre fora de combate. Em combate, exige uma ação. Se houver um bracelete equipado em cada braço, a mesma ação pode destravar os dois.
 

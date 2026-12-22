@@ -52,10 +52,9 @@ _[A definir: descrição do nível.]_
 
 **Mártir:** Ao entrar em colapso, todos os membros do grupo recuperam todos os PE.
 
-**Na Ferida:** Para cada condição negativa no inimigo, +1 dado de dano contra ele.
+**Característica 2:** A definir.
 
-**Tudo ou Nada:** Enquanto seus golpes acertarem, pode continuar agindo durante o turno. No final do turno, seus PE são reduzidos a 0. Se já estava com 0 de PE, +10 Estresse.
-
+**Característica 3:** A definir.
 ## Nível 4 — A definir
 
 _[A definir: descrição do nível.]_
