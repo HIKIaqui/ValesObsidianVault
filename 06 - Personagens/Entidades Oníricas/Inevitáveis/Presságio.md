@@ -7,11 +7,11 @@ tags:
 ---
 #Entidade
 
-**Tipo** — Existencial  
-**Origem Emocional** — O medo da própria morte e a angústia de perceber que ela está próxima.  
-**Alcance** — Individual a cada aparição.  
-**Manifestação no Véu** — Um velho pálido que observa à distância.  
-**Cavaleiro** — Morte.
+**Tipo:** Existencial
+**Origem Emocional:** O medo da própria morte e a angústia de perceber que ela está próxima.
+**Alcance:** Individual a cada aparição.
+**Manifestação no Véu:** Um velho pálido que observa à distância.
+**Cavaleiro:** Morte.
 
 ---
 

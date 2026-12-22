@@ -1,6 +1,10 @@
+---
+aliases:
+  - Cavaleiro da Guerra
+---
 #Entidade
 **Tipo:** Existencial
-**Origem Emocional:** Injustiça, falta de controle, frustração, caos sem sentido
+**Origem Emocional:** Injustiça, falta de controle, frustração, caos sem sentido, guerra.
 **Alcance:** Além do Véu
 **Manifestação no Véu:** Os Jogos
 

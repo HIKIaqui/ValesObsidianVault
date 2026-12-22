@@ -8,11 +8,11 @@ aliases:
 ---
 #Entidade
 
-**Tipo** — Existencial  
-**Origem Emocional** — Medo da doença, da deterioração do corpo e da mente, e do sofrimento que se alastra de pessoa em pessoa.  
-**Alcance** — Individual em seus encontros, regional em suas infestações.  
-**Manifestação no Véu** — Vermes da Insanidade, surtos e contato onírico.  
-**Cavaleiro** — Peste.
+**Tipo:** Existencial  
+**Origem Emocional:** Medo da doença, da deterioração do corpo e da mente, e do sofrimento que se alastra de pessoa em pessoa.  
+**Alcance:** Individual em seus encontros, regional em suas infestações.  
+**Manifestação no Véu:** Vermes da Insanidade, surtos e contato onírico.  
+**Cavaleiro:** Peste.
 
 ---
 
