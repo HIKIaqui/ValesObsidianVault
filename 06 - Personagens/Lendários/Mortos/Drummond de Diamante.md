@@ -1248,10 +1248,10 @@ Parte dos objetos relacionados ao Rei dos Vermes foi selada no Cofre de Diamante
 
 Derrotou o [[A Peste|Rei dos Vermes]] firmando um contrato com o mesmo:
 "A Peste não pode agir diretamente sob o Véu Comum até a morte do [[Rei Drummond]] ocorrer. Em troca, A Peste poderia agir livremente sob seu corpo e de toda a sua linhagem a partir de agora."
-Um contrato relativamente fácil para [[A Peste]] aceitar, dado que bastaria matar o Rei e continuar o que queria fazer. Ainda assim, demorou mais que o esperado para conseguir isso.
+Um contrato relativamente fácil para [[A Peste]] aceitar, dado que bastaria matar o Rei e continuar o que queria fazer. Ainda assim, demorou mais que o esperado para conseguir isso, perdendo sua influência no processo, por não poder agir diretamente naquele plano da realidade.
 
-Scarlet então firmou um contrato com o [[O Mestre|Cavaleiro da Guerra]] após vencer um Jogo dele.
-"Pessoas que passaram por um [[Despertar Elemental]] não podem ser alvo de intervenção direta do [[A Peste|Rei dos Vermes]] no [[Véu Comum]]. Em troca, toda a linhagem de Scarlet, incluindo ela mesma, terá desvantagem em jogos d'[[O Mestre]], e sempre serão escolhidos ao menos uma vez durante a vida para um Grande Jogo. Além disso, Scarlet deve imediatamente vencer um jogo d'[[O Mestre]] ou os benefícios desse pacto serão anulados, restando apenas os custos."
+Scarlet então firmou um contrato com o [[O Mestre|Cavaleiro da Guerra]]:
+"Pessoas que passaram por um [[Despertar Elemental]] não podem ser alvo de intervenção direta do [[A Peste|Rei dos Vermes]] no [[Véu Comum]]. Em troca, toda a linhagem de Scarlet, incluindo ela mesma, terá desvantagem em jogos d'[[O Mestre]], e sempre serão escolhidos ao menos uma vez durante a vida para um Grande Jogo. Além disso, Scarlet deve imediatamente vencer um Grande Jogo d'[[O Mestre]], com essas circunstâncias já presentes ou os benefícios desse pacto serão anulados, restando apenas os custos."
 Um pacto poderoso, porém, aceito, dado que isso garantiria mais justiça e uma batalha mais interessante contra [[A Peste]], além dos benefícios próprios para [[O Mestre]].
 
 Porém, o Rei firmou outro contrato no momento da sua morte com o [[Presságio|Cavaleiro da Morte]], para interromper os planos do [[A Peste|Cavaleiro da Peste]], o próprio [[A Peste|Rei dos Vermes]]. Em troca, a morte aceitou menos que o comum, dado que o pedido era para o futuro de outra pessoa, algo incomum de se desejar antes de morrer. Ainda assim, o contrato foi:
