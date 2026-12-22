@@ -30,8 +30,33 @@
               "icon": "lucide-file",
               "title": "A Peste"
             }
+          },
+          {
+            "id": "17a4267236229ed6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "06 - Personagens/Entidades Oníricas/Inevitáveis/Presságio.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Presságio"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -313,14 +338,14 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "17a4267236229ed6",
   "lastOpenFiles": [
-    "13 - SISTEMA DE RPG/Pactos/Fendas no Sistema.md",
     "conflict-files-obsidian-git.md",
+    "06 - Personagens/Entidades Oníricas/Inevitáveis/A Peste.md",
     "06 - Personagens/Entidades Oníricas/Inevitáveis/Presságio.md",
+    "13 - SISTEMA DE RPG/Pactos/Fendas no Sistema.md",
     "13 - SISTEMA DE RPG/Pactos/Pactos.md",
     "06 - Personagens/Entidades Oníricas/Inevitáveis/O Mestre.md",
-    "06 - Personagens/Entidades Oníricas/Inevitáveis/A Peste.md",
     "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/03 - Floresta dos Lamentos/03 - Floresta dos Lamentos.md",
     "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/02 - Malaquita/02 - Malaquita.md",
     "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/02 - Malaquita/01 - Ruínas de Néxora/01 - Ruínas de Néxora.md",
