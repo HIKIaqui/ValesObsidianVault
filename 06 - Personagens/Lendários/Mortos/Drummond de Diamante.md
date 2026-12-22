@@ -1252,7 +1252,7 @@ Um contrato relativamente fácil para [[A Peste]] aceitar, dado que bastaria mat
 
 Scarlet então firmou um contrato com o [[O Mestre|Cavaleiro da Guerra]] após vencer um Jogo dele.
 "Pessoas que passaram por um [[Despertar Elemental]] não podem ser alvo de intervenção direta do [[A Peste|Rei dos Vermes]] no [[Véu Comum]]. Em troca, toda a linhagem de Scarlet, incluindo ela mesma, terá desvantagem em jogos d'[[O Mestre]], e sempre serão escolhidos ao menos uma vez durante a vida para um Grande Jogo. Além disso, Scarlet deve imediatamente vencer um jogo d'[[O Mestre]]."
-Um pacto poderoso, porém, aceito, dado que isso garantiria mais justiça e uma batalha mais interessante contra [[A Peste]], além dos benefícios próprios para [[O Mestre]]
+Um pacto poderoso, porém, aceito, dado que isso garantiria mais justiça e uma batalha mais interessante contra [[A Peste]], além dos benefícios próprios para [[O Mestre]].
 
 Porém, o Rei firmou outro contrato no momento da sua morte com o [[Presságio|Cavaleiro da Morte]], para interromper os planos do [[A Peste|Cavaleiro da Peste]], o próprio [[A Peste|Rei dos Vermes]]. Em troca, a morte aceitou menos que o comum, dado que o pedido era para o futuro de outra pessoa, algo incomum de se desejar antes de morrer. Ainda assim, o contrato foi:
 "Violet de Diamante deve ser protegida de mortes evitáveis que não comprometam fortemente a imparcialidade do [[Presságio|Cavaleiro da Morte]]. Teria uma vida garantida de não acabar cedo, mas cheia de dor e sofrimento."
