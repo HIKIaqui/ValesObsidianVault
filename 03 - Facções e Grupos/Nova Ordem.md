@@ -98,7 +98,7 @@ A língua utilizada pelos ratos é baseada nos idiomas humanos comuns dos Vales,
 
 ### Bandeira
 
-A bandeira da Nova Ordem apresenta um desenho simples de um rato. Seus traços possuem a aparência de arranhões, feitos originalmente pelas garras dos próprios ratos.
+A bandeira da Nova Ordem apresenta um desenho simples de um rosto de rato. Seus traços possuem a aparência de arranhões, feitos originalmente pelas garras dos próprios ratos.
 
 ### Queijo
 

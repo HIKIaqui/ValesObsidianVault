@@ -13,10 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "06 - Personagens/Lendários/Mortos/Drummond de Diamante.md",
+                "file": "04 - Criaturas e Bestiário/Monstro/Aberração/Rato Sapiente.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -28,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Drummond de Diamante"
+              "title": "Rato Sapiente"
             }
           }
         ]
@@ -315,9 +317,16 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "04 - Criaturas e Bestiário/Monstro/Aberração/Príncipe Faminto.md",
+    "04 - Criaturas e Bestiário/Monstro/Aberração/Escarniçador.md",
+    "04 - Criaturas e Bestiário/Monstro/Aberração/Carnicidas/Carnicidas.md",
+    "04 - Criaturas e Bestiário/04 - Criaturas e Bestiário.md",
+    "03 - Facções e Grupos/Nova Ordem.md",
+    "06 - Personagens/Por Local/Vale Direito/Rubi/Kark o Coração.md",
+    "04 - Criaturas e Bestiário/Monstro/Aberração/Rato Sapiente.md",
+    "06 - Personagens/Lendários/Mortos/Drummond de Diamante.md",
     "13 - SISTEMA DE RPG/13 - SISTEMA DE RPG.md",
     "13 - SISTEMA DE RPG/Pactos/Pactos.md",
-    "06 - Personagens/Lendários/Mortos/Drummond de Diamante.md",
     "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Academia de Caçadores Ametista.md",
     "06 - Personagens/Entidades Oníricas/Inevitáveis/A Peste.md",
     "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Academia de Caçadores Ametista/Academia de Caçadores Ametista.md",
@@ -335,14 +344,7 @@
     "10 - Itens, Artefatos, Tecnologia/Armas/Bracelete de Disparo.md",
     "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera/Véspera.md",
     "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Reino de Ametista.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera/Cordilheira-dos-Pregadores-Ametista.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Bar do Destinlado.md",
-    "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista/Véspera/Padre de Véspera.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/02 - Citrino/Reino de Citrino/Reino de Citrino.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/02 - Citrino/Reino de Citrino/Cordilheira-dos-Pregadores-Citrino.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera/Vespera.md",
     "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista/Véspera",
-    "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista/Sem título.md",
     "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera",
     "04 - Criaturas e Bestiário/Monstro/Constructo/Pas",
     "06 - Personagens/Por Local/Vale Esquerdo/Turmalina",
