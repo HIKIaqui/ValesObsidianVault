@@ -5,7 +5,7 @@ aliases:
   - Kark, o Coração
   - Kark, o Compassivo
 ---
-**Espécie** · Rato gigante inteligente  
+**Espécie** · [[Rato Sapiente|Rato Sapiente Gigante]]  
 **Idade** · 42 anos  
 **Ocupação** · Terceiro líder da [[Nova Ordem]]  
 **Moradia** · [[Nova Ordem#O Grande Ninho|O Grande Ninho]], em [[01 - Rubi|Rubi]]

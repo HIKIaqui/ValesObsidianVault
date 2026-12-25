@@ -2,7 +2,7 @@
 aliases:
   - A Nova Ordem
 ---
-A Nova Ordem é uma das duas grandes facções formadas pelos ratos inteligentes dos Vales. Possui colônias espalhadas por todo o continente e é governada atualmente por [[Kark o Coração]].
+A Nova Ordem é uma das duas grandes facções formadas pelos [[Rato Sapiente|Ratos Sapientes]] dos Vales. Possui colônias espalhadas por todo o continente e é governada atualmente por [[Kark o Coração]].
 
 Seu objetivo é exterminar a humanidade e estabelecer uma nova ordem no mundo. Seus membros acreditam que os humanos não merecem ocupar a posição que ocupam e que um mundo sem eles seria melhor para os ratos e para os próprios Vales.
 
@@ -24,7 +24,7 @@ Não houve uma única tragédia responsável por essa conclusão. Os ratos possu
 
 A esmagadora maioria dos ratos da Nova Ordem são ratos comuns.
 
-A inteligência dos mutados é hereditária. Eles possuem capacidade de raciocínio lógico, fala e longevidade comparáveis às humanas, mas apresentam fertilidade extremamente baixa. Por isso, permanecem raros mesmo após diversas gerações.
+A inteligência dos [[Rato Sapiente|Ratos Sapientes]] é hereditária. Eles conseguem se reproduzir apenas com outros Ratos Sapientes. Possuem capacidade de raciocínio lógico, fala e longevidade comparáveis às humanas, mas apresentam fertilidade extremamente baixa. Por isso, permanecem raros mesmo após diversas gerações.
 
 As proporções estimadas são:
 
