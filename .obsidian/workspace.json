@@ -11,26 +11,10 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "06 - Personagens/Por Local/Vale Direito/Rubi/Kark o Coração.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Kark o Coração"
+              "title": "Nova aba"
             }
           }
         ]
@@ -311,19 +295,18 @@
       "obsidian-leaflet-plugin:Open Leaflet Map": false,
       "homepage:Open homepage": false,
       "obsidian-git:Open Git source control": false,
-      "obsidian-5e-statblocks:Open Creature pane": false,
-      "calendarium:Open Calendarium": false
+      "obsidian-5e-statblocks:Open Creature pane": false
     }
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "06 - Personagens/Por Local/Vale Direito/Rubi/Kark o Coração.md",
     "04 - Criaturas e Bestiário/Monstro/Aberração/Rato Sapiente.md",
     "04 - Criaturas e Bestiário/Monstro/Aberração/Príncipe Faminto.md",
     "04 - Criaturas e Bestiário/Monstro/Aberração/Escarniçador.md",
     "04 - Criaturas e Bestiário/Monstro/Aberração/Carnicidas/Carnicidas.md",
     "04 - Criaturas e Bestiário/04 - Criaturas e Bestiário.md",
     "03 - Facções e Grupos/Nova Ordem.md",
-    "06 - Personagens/Por Local/Vale Direito/Rubi/Kark o Coração.md",
     "06 - Personagens/Lendários/Mortos/Drummond de Diamante.md",
     "13 - SISTEMA DE RPG/13 - SISTEMA DE RPG.md",
     "13 - SISTEMA DE RPG/Pactos/Pactos.md",
