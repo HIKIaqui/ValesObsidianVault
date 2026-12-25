@@ -55,9 +55,11 @@ A capacidade de um Rato Sapiente falar não é algo que ele necessariamente reve
 Os primeiros Ratos Sapientes chegaram a trabalhar juntos, mas divergências sobre a relação que deveriam manter com a humanidade resultaram na formação de duas grandes facções.
 
 - [[Nova Ordem]] - acredita que os humanos não merecem o mundo que ocupam e pretende exterminar a humanidade.
-- A outra facção prioriza a sobrevivência de suas colônias e sua expansão conforme surgem oportunidades, sem possuir interesse particular no extermínio dos humanos.
+- [[Grande Rede]] - prioriza a sobrevivência de suas colônias e sua expansão conforme surgem oportunidades, sem possuir interesse particular no extermínio dos humanos.
 
 Ambas possuem colônias distribuídas por todo o continente, com liderança e representantes locais ou regionais. A população dessas colônias é constituída principalmente por ratos comuns.
+
+Ratos da Grande Rede e da Nova Ordem seguem tradições semelhantes quanto à identificação das ninhadas e ao uso de apelidos, embora seus nomes tendam a apresentar sons diferentes.
 
 A hostilidade de um Rato Sapiente em relação a outras espécies depende de suas convicções, experiências e afiliação política. Não é uma característica inerente à espécie.
 

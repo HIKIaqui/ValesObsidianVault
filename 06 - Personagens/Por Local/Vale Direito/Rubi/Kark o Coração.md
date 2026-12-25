@@ -77,3 +77,9 @@ Kark se considera responsável pelos ratos comuns que atendem às suas ordens, e
 Existe, entretanto, uma contradição nessa relação. Os ratos comuns não necessariamente possuem capacidade para compreender as intenções e consequências de todas as atividades nas quais são empregados pela Nova Ordem. O fato de Kark agir em nome do bem-estar de sua espécie não resolve essa questão.
 
 Essa é uma crítica que tem consideravelmente mais chances de ser levada a sério por Kark quando vem de outro rato.
+
+## Relação com [[Lumi a Mente]]
+
+Kark não gosta particularmente de Lumi, a líder da [[Grande Rede]], mas a tolera. Considera suas decisões políticas equivocadas e costuma procurar motivos para discutir com ela. Lumi raramente corresponde às suas provocações e tende a continuar tratando-o com gentileza.
+
+As duas facções não mantêm uma disputa aberta. Kark continua se importando com os ratos da Grande Rede e pode prestar auxílio às suas ninhadas quando necessário, independentemente de sua opinião sobre a líder.
