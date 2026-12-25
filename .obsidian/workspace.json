@@ -295,11 +295,14 @@
       "obsidian-leaflet-plugin:Open Leaflet Map": false,
       "homepage:Open homepage": false,
       "obsidian-git:Open Git source control": false,
-      "obsidian-5e-statblocks:Open Creature pane": false
+      "obsidian-5e-statblocks:Open Creature pane": false,
+      "calendarium:Open Calendarium": false
     }
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "06 - Personagens/Por Local/Vale Esquerdo/Citrino/Lumi a Mente.md",
+    "03 - Facções e Grupos/Grande Rede.md",
     "06 - Personagens/Por Local/Vale Direito/Rubi/Kark o Coração.md",
     "04 - Criaturas e Bestiário/Monstro/Aberração/Rato Sapiente.md",
     "04 - Criaturas e Bestiário/Monstro/Aberração/Príncipe Faminto.md",
@@ -325,8 +328,6 @@
     "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/06 - Rio Eterno/06 - Rio Eterno.md",
     "13 - SISTEMA DE RPG/Pactos",
     "10 - Itens, Artefatos, Tecnologia/Armas/Bracelete de Disparo.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera/Véspera.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Reino de Ametista.md",
     "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista/Véspera",
     "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera",
     "04 - Criaturas e Bestiário/Monstro/Constructo/Pas",

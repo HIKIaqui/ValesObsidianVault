@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "Nova Ordem",
+      "path": "03 - Facções e Grupos/Nova Ordem.md"
+    },
+    {
+      "basename": "Grande Rede",
+      "path": "03 - Facções e Grupos/Grande Rede.md"
+    },
+    {
       "basename": "Kark o Coração",
       "path": "06 - Personagens/Por Local/Vale Direito/Rubi/Kark o Coração.md"
     },
@@ -23,10 +31,6 @@
     {
       "basename": "04 - Criaturas e Bestiário",
       "path": "04 - Criaturas e Bestiário/04 - Criaturas e Bestiário.md"
-    },
-    {
-      "basename": "Nova Ordem",
-      "path": "03 - Facções e Grupos/Nova Ordem.md"
     },
     {
       "basename": "Drummond de Diamante",
@@ -195,10 +199,6 @@
     {
       "basename": "Arraia de Tormenta",
       "path": "04 - Criaturas e Bestiário/Fera/Arraia de Tormenta.md"
-    },
-    {
-      "basename": "Os Destinados",
-      "path": "03 - Facções e Grupos/Grupos Religiosos/Os Destinados.md"
     }
   ],
   "omittedPaths": [],
