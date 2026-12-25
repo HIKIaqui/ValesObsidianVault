@@ -14,7 +14,7 @@ Os ratos inteligentes surgiram a partir do contato de ratos comuns com lixo cont
 
 Os primeiros ratos inteligentes chegaram a trabalhar juntos. À medida que começaram a se organizar politicamente, divergiram sobre como deveriam lidar com a humanidade.
 
-Uma parte deles desejava garantir a sobrevivência dos ratos e expandir suas colônias conforme surgissem oportunidades. Para esses ratos, a existência da humanidade não precisava ser um problema.
+A parte que formaria a [[Grande Rede]] desejava garantir a sobrevivência dos ratos e expandir suas colônias conforme surgissem oportunidades. Para esses ratos, a existência da humanidade não precisava ser um problema.
 
 A outra parte concluiu que a humanidade precisava deixar de existir. Foi assim que surgiu a Nova Ordem.
 
@@ -108,11 +108,13 @@ Presumir que um rato inteligente necessariamente gosta de queijo é considerado 
 
 ## Relações
 
-### A outra facção de ratos
+### [[Grande Rede]]
 
-As duas facções surgiram da divergência de ideias entre os primeiros ratos inteligentes. A rival da Nova Ordem prioriza a sobrevivência e a expansão de suas colônias conforme surgem oportunidades, sem possuir interesse particular em exterminar os humanos.
+As duas facções surgiram da divergência de ideias entre os primeiros ratos inteligentes. A Grande Rede prioriza a sobrevivência e a expansão de suas colônias conforme surgem oportunidades, sem possuir interesse particular em exterminar os humanos.
 
 É consideravelmente mais discreta quanto à própria existência.
+
+As facções mal se suportam politicamente, mas não mantêm uma disputa aberta e continuam se importando com os ratos da outra sociedade. Podem prestar auxílio mútuo quando suas colônias necessitam de ajuda, apesar das divergências entre seus líderes.
 
 ### [[Elgor de Rubi]]
 
