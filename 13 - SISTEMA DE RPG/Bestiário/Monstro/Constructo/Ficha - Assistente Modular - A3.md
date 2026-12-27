@@ -16,7 +16,7 @@ grau: 2
 hp: 25
 pe: 5
 armadura: 4
-esquiva: 10
+esquiva: 12
 atributos:
 - 2
 - 2
@@ -61,13 +61,9 @@ actions:
     ele pode fechar a tampa sobre a mão ou o antebraço da pessoa. Testa Força contra
     Força ou Acrobacia do alvo, como em [[Agarrar]]. Se vencer, o alvo fica [[Agarrado]].
     A tentativa revela o A3. Ele permanece na Forma de Caixa enquanto mantém o agarrão.
-- name: Agarrar com as Pernas (Ação)
-  desc: |-
-    Com as pernas estendidas, pode usar a ação comum [[Agarrar]] para prender um
-    alvo entre as pernas. Pode manter apenas um alvo agarrado por vez.
 - name: Esmagar (Ação)
   desc: |-
-    Porrada | Precisão 0 | Dano 2d6 de Impacto | Crítico 20.
+    Porrada | Precisão 0 | Dano 3d6 de Impacto | Crítico 20.
     Só pode ser usado contra um alvo que o A3 já mantinha [[Agarrado]] no início
     do turno, seja pela tampa ou pelas pernas.
 fraquezas:

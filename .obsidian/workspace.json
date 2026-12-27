@@ -11,10 +11,26 @@
             "id": "a76644845e71eadf",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "13 - SISTEMA DE RPG/Bestiário/Monstro/Constructo/Ficha - Assistente Modular - A3.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Ficha - Assistente Modular - A3"
             }
           }
         ]
@@ -232,6 +248,10 @@
   },
   "active": "a76644845e71eadf",
   "lastOpenFiles": [
+    "04 - Criaturas e Bestiário/Monstro/Constructo/Assistente Modular - A3.md",
+    "04 - Criaturas e Bestiário/Monstro/Constructo/Soldado de Cobre - M1.md",
+    "04 - Criaturas e Bestiário/04 - Criaturas e Bestiário.md",
+    "07 - Contratos/07 - Contratos.md",
     "LICENSE",
     "03 - Facções e Grupos/Nova Ordem.md",
     "03 - Facções e Grupos/Grande Rede.md",
@@ -259,16 +279,12 @@
     "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista/Véspera",
     "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera",
     "04 - Criaturas e Bestiário/Fera/Bramador.md",
-    "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Bramador.md",
-    "04 - Criaturas e Bestiário/Fera/Arraia de Tormenta.md",
-    "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Unicórnio de Freixo.md",
     "06 - Personagens/Por Local/Vale Esquerdo/Turmalina",
     "06 - Personagens/Por Local/Vale Esquerdo/Safira/Posto Avançado Safira",
     "06 - Personagens/Por Local/Vale Esquerdo/Safira/QG da Força Tarefa",
     "06 - Personagens/Por Local/Vale Esquerdo/Safira",
     "06 - Personagens/Por Local/Vale Esquerdo/Citrino",
     "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista/Bar do Destinlado",
-    "06 - Personagens/Por Local/Vale Direito/Diamante",
     "98 - Dev/Homepage.canvas",
     "atlas-vtt/assets/thumbnails/Occultist_1791776616627_5kxhbm-9c341e03.webp",
     "atlas-vtt/assets/thumbnails/Knight_1791776616604_hwoj2o-928a2821.webp",

@@ -1,16 +1,32 @@
 {
   "recentFiles": [
     {
+      "basename": "Ficha - Assistente Modular - A3",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Monstro/Constructo/Ficha - Assistente Modular - A3.md"
+    },
+    {
+      "basename": "Assistente Modular - A3",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Assistente Modular - A3.md"
+    },
+    {
+      "basename": "Soldado de Cobre - M1",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Soldado de Cobre - M1.md"
+    },
+    {
+      "basename": "04 - Criaturas e Bestiário",
+      "path": "04 - Criaturas e Bestiário/04 - Criaturas e Bestiário.md"
+    },
+    {
+      "basename": "07 - Contratos",
+      "path": "07 - Contratos/07 - Contratos.md"
+    },
+    {
       "basename": "Unicórnio de Freixo",
       "path": "04 - Criaturas e Bestiário/Fera/Unicórnio de Freixo.md"
     },
     {
       "basename": "Tucho de Bico Amarelo",
       "path": "04 - Criaturas e Bestiário/Fera/Tucho de Bico Amarelo.md"
-    },
-    {
-      "basename": "04 - Criaturas e Bestiário",
-      "path": "04 - Criaturas e Bestiário/04 - Criaturas e Bestiário.md"
     },
     {
       "basename": "Fera",
@@ -183,22 +199,6 @@
     {
       "basename": "Arcanoscópio",
       "path": "10 - Itens, Artefatos, Tecnologia/Únicos/Ferramentas e Armas/Tecnologia/Arcanoscópio.md"
-    },
-    {
-      "basename": "Soqueiras de Aço",
-      "path": "10 - Itens, Artefatos, Tecnologia/Armas/Por Raridade/1 - Comum/Soqueiras de Aço.md"
-    },
-    {
-      "basename": "Machado Simples",
-      "path": "10 - Itens, Artefatos, Tecnologia/Armas/Por Raridade/1 - Comum/Machado Simples.md"
-    },
-    {
-      "basename": "Faca Simples",
-      "path": "10 - Itens, Artefatos, Tecnologia/Armas/Por Raridade/1 - Comum/Faca Simples.md"
-    },
-    {
-      "basename": "Espada Curta",
-      "path": "10 - Itens, Artefatos, Tecnologia/Armas/Por Raridade/1 - Comum/Espada Curta.md"
     }
   ],
   "omittedPaths": [],
