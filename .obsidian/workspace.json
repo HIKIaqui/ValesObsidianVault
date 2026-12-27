@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "4509724f8bf84da7",
+        "id": "b53f00bc7cb73ff5",
         "type": "tabs",
         "children": [
           {
-            "id": "e7a7b303c61786dc",
+            "id": "6e37737e67bc4e94",
             "type": "leaf",
             "state": {
-              "type": "empty",
+              "type": "rpg-manager-readme",
               "state": {},
-              "icon": "lucide-file",
-              "title": "Nova aba"
+              "icon": "d20",
+              "title": "RPG Manager Documentation"
             }
           }
         ]
@@ -230,7 +230,7 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "7859ad8b02919bb4",
+  "active": "6e37737e67bc4e94",
   "lastOpenFiles": [
     "LICENSE",
     "03 - Facções e Grupos/Nova Ordem.md",
