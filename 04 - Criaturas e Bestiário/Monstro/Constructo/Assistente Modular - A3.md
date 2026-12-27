@@ -9,6 +9,7 @@ tags:
 # Descrição
 
 Um constructo biomecânico criado pelo antigo reino de Malaquita para transportar reagentes, documentos, substâncias perigosas ou até objetos amaldiçoados entre setores dos laboratórios.
+Tem forma de baú.
 
 Composto por fragmentos biometálicos articulados e músculos artificiais, ele é capaz de:
 

@@ -94,7 +94,7 @@ O Medidor pode revelar uma concentração anormal ao redor de uma pessoa pactuad
 
 #### [[Sagrado]]
 
-Leituras de Sagrado são raras e frequentemente difíceis de comparar. O Medidor pode registrar sua presença e variação, mas não identifica qual divindade, relíquia ou fenômeno a originou.
+Leituras de Sagrado incomuns são raras e frequentemente difíceis de comparar. O Medidor pode registrar sua presença e variação, mas não identifica qual divindade, relíquia ou fenômeno a originou.
 
 ---
 ## Uso no Vale Sombrio

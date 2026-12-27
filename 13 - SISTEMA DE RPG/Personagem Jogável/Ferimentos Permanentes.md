@@ -90,14 +90,14 @@ Nessa situação:
 
 ### Corte
 
-| d6 | Consequência | Efeito |
-| --- | --- | --- |
-| 6 | **Corte superficial** | Só deixa cicatriz visível. |
-| 5 | **Pele Rasgada** | -5 Vontade até ser curado aos PV Máximos. |
-| 4 | **Tendão Cortado** | -5 em Reflexos, Arrancada e Acrobacia até ser tratado. Após recuperação, -1 permanente. |
-| 3 | **Músculo Rasgado** | -5 em Técnica, Porrada e Força até ser tratado. Após recuperação, -1 permanente. |
-| 2 | **Dedos ou parte de membro cortados** | Perda funcional parcial do membro afetado. -1 ponto no Atributo Agilidade permanentemente. Teste de Vontade (Dif. 25) ou Trauma **Dor Fantasma**: sofre 1 de Dano que ignora Armadura ao usar o membro afetado. Se estava abaixo da metade dos PV máximos, também sofre +1 Estresse. |
-| 1 | **Amputação Completa** | Perde o uso do membro. Além disso, -1 ponto no Atributo Agilidade permanentemente. Teste de Vontade (Dif. 25) ou Trauma **Membro Fantasma**: perde vantagem em todo ataque de oportunidade ou reflexo. |
+| d6  | Consequência                          | Efeito                                                                                                                                                                                                                                                                               |
+| --- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 6   | **Corte superficial**                 | Só deixa cicatriz visível.                                                                                                                                                                                                                                                           |
+| 5   | **Pele Rasgada**                      | -5 Vontade até ser curado aos PV Máximos.                                                                                                                                                                                                                                            |
+| 4   | **Tendão Cortado**                    | -5 em Reflexos, Arrancada e Acrobacia até ser tratado. Após recuperação, -1 permanente.                                                                                                                                                                                              |
+| 3   | **Músculo Rasgado**                   | -5 em Técnica, Porrada e Força até ser tratado. Após recuperação, -1 permanente.                                                                                                                                                                                                     |
+| 2   | **Dedos ou parte de membro cortados** | Perda funcional parcial do membro afetado. -1 ponto no Atributo Agilidade permanentemente. Teste de Vontade (Dif. 25) ou Trauma **Dor Fantasma**: sofre 1 de Dano que ignora Armadura ao usar o membro afetado. Se estava abaixo da metade dos PV máximos, também sofre +1 Estresse. |
+| 1   | **Amputação Completa**                | Perde o uso do membro. Além disso, -1 ponto no Atributo Agilidade permanentemente. Teste de Vontade (Dif. 25) ou Trauma **Membro Fantasma**: perde vantagem em todo ataque de oportunidade ou reflexo.                                                                               |
 
 ### Perfuração
 

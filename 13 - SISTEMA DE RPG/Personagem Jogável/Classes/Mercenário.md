@@ -63,7 +63,7 @@ Você conhece pegadas humanas, mentiras e o rastro de quem está fugindo da pró
 
 **Escolha 1 Característica.**
 
-**Finalizador:** Se o inimigo estiver com menos de metade da vida, recebe +1 Dado de Dano contra ele.
+**Finalizador:** Se o inimigo estiver com metade da vida ou menos, recebe +1 Dado de Dano contra ele.
 
 **Nada Pessoal:** +5 de Bônus para testes em resposta a qualquer ação social de outro direcionada a você, como persuasão, manipulação, intimidação, etc.
 
@@ -75,12 +75,12 @@ Você sabe como fazer até o maior dos inimigos sangrar.
 
 **Sem Saída:** Ao causar dano:
 
-1. Aplica no alvo a condição “Pressionado” ( -1 Precisão contra todos, exceto se o alvo estiver “Dominando”. Essa condição é removida no fim do turno. )
-2. Recebe o efeito “Dominando” ( +1 Precisão se o alvo estiver “Pressionado”. Esse efeito é removido no fim do turno. )
+1. Aplica no alvo a condição “[[Pressionado]]” ( -1 Precisão contra todos, exceto se o alvo estiver “[[Dominando]]”. Essa condição é removida no fim do turno. )
+2. Recebe o efeito “[[Dominando]]” ( +1 Precisão se o alvo estiver “[[Pressionado]]”. Esse efeito é removido no fim do turno. )
 
-**Olho Clínico:** Ao observar uma cena, alvo ou ambiente, pode perguntar ao mestre “Qual o maior perigo aqui?” ou “Quem é a maior ameaça?”. O mestre deve responder com base na ameaça mais relevante no momento, considerando o contexto atual da situação. A resposta só precisa apontar a ameaça, não explicar.
+**Olho Clínico:** Ao observar uma cena, alvo ou ambiente, pode perguntar ao mestre “Qual o maior perigo aqui?” ou “Quem é a maior ameaça?”. O mestre deve responder com base na ameaça mais relevante no momento e local, considerando o contexto atual da situação, mesmo que a razão seja desconhecida ainda. A resposta só precisa apontar a ameaça, não explicar.
 
-**Dança da Faca:** Após derrubar ou executar um inimigo, recebe 1 Ação de Movimento Extra.
+**Dança da Faca:** Após derrubar ou executar um inimigo, recebe 1 [[Ações|Ação de Movimento]] extra.
 
 ## Nível 4 — Exterminador
 
@@ -90,6 +90,6 @@ O seu corpo é uma arma, e apenas isso.
 
 **Exército de um Homem só:** Quando em desvantagem numérica ou separado do grupo, recebe +1 Dado em Precisão e Dano.
 
-**Brutalizar:** Para cada acerto consecutivo seu em um inimigo, +1 Dado de Dano. Ao errar ou atacar outro alvo, esse bônus zera novamente.
+**Brutalizar:** Para cada acerto consecutivo seu em um inimigo, +1 Dado de Dano. Ao errar ou atacar outro alvo, esse bônus zera novamente. (Não limitado a uma vez por turno ou ação.)
 
 **Sequência Mortal:** Ao derrubar ou executar um inimigo, pode realizar uma ação ofensiva extra nesse turno.

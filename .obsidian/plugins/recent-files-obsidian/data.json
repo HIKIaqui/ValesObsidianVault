@@ -1,8 +1,60 @@
 {
   "recentFiles": [
     {
+      "basename": "Unicórnio de Freixo",
+      "path": "04 - Criaturas e Bestiário/Fera/Unicórnio de Freixo.md"
+    },
+    {
+      "basename": "Tucho de Bico Amarelo",
+      "path": "04 - Criaturas e Bestiário/Fera/Tucho de Bico Amarelo.md"
+    },
+    {
+      "basename": "04 - Criaturas e Bestiário",
+      "path": "04 - Criaturas e Bestiário/04 - Criaturas e Bestiário.md"
+    },
+    {
+      "basename": "Fera",
+      "path": "04 - Criaturas e Bestiário/Fera/Fera.md"
+    },
+    {
+      "basename": "Macaco Artilheiro",
+      "path": "04 - Criaturas e Bestiário/Fera/Macaco Artilheiro.md"
+    },
+    {
+      "basename": "Aranha Arco-Íris",
+      "path": "04 - Criaturas e Bestiário/Monstro/Insectóide/Aranha Arco-Íris.md"
+    },
+    {
+      "basename": "Bico de Vidro",
+      "path": "04 - Criaturas e Bestiário/Fera/Bico de Vidro.md"
+    },
+    {
+      "basename": "Pseudo-Unicórnio",
+      "path": "04 - Criaturas e Bestiário/Monstro/Insectóide/Pseudo-Unicórnio.md"
+    },
+    {
+      "basename": "Espreitador",
+      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Médio/Espreitador.md"
+    },
+    {
+      "basename": "Amálgama",
+      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Maior/Amálgama.md"
+    },
+    {
+      "basename": "Esquecido",
+      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Esquecido.md"
+    },
+    {
+      "basename": "Amaldiçoado",
+      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Amaldiçoado.md"
+    },
+    {
       "basename": "Grande Rede",
       "path": "03 - Facções e Grupos/Grande Rede.md"
+    },
+    {
+      "basename": "Demônios de Vanadinita Nômades",
+      "path": "03 - Facções e Grupos/Demônios de Vanadinita Nômades.md"
     },
     {
       "basename": "Nova Ordem",
@@ -13,192 +65,140 @@
       "path": "06 - Personagens/Por Local/Vale Direito/Rubi/Kark o Coração.md"
     },
     {
-      "basename": "Rato Sapiente",
-      "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Rato Sapiente.md"
-    },
-    {
-      "basename": "Príncipe Faminto",
-      "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Príncipe Faminto.md"
-    },
-    {
-      "basename": "Escarniçador",
-      "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Escarniçador.md"
+      "basename": "Afogador",
+      "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Afogador.md"
     },
     {
       "basename": "Carnicidas",
       "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Carnicidas/Carnicidas.md"
     },
     {
-      "basename": "04 - Criaturas e Bestiário",
-      "path": "04 - Criaturas e Bestiário/04 - Criaturas e Bestiário.md"
+      "basename": "Constructo",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Constructo.md"
     },
     {
-      "basename": "Drummond de Diamante",
-      "path": "06 - Personagens/Lendários/Mortos/Drummond de Diamante.md"
+      "basename": "Insectóide",
+      "path": "04 - Criaturas e Bestiário/Monstro/Insectóide/Insectóide.md"
     },
     {
-      "basename": "13 - SISTEMA DE RPG",
-      "path": "13 - SISTEMA DE RPG/13 - SISTEMA DE RPG.md"
+      "basename": "Monstro",
+      "path": "04 - Criaturas e Bestiário/Monstro/Monstro.md"
     },
     {
-      "basename": "Pactos",
-      "path": "13 - SISTEMA DE RPG/Pactos/Pactos.md"
+      "basename": "Lembrado",
+      "path": "04 - Criaturas e Bestiário/Espírito/Lembrado.md"
     },
     {
-      "basename": "Academia de Caçadores Ametista",
-      "path": "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Academia de Caçadores Ametista.md"
+      "basename": "Corrompido",
+      "path": "04 - Criaturas e Bestiário/Espírito/Corrompido.md"
     },
     {
-      "basename": "A Peste",
-      "path": "06 - Personagens/Entidades Oníricas/Inevitáveis/A Peste.md"
+      "basename": "Fada",
+      "path": "04 - Criaturas e Bestiário/Espírito/Fada.md"
     },
     {
-      "basename": "Academia de Caçadores Ametista",
-      "path": "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Academia de Caçadores Ametista/Academia de Caçadores Ametista.md"
+      "basename": "Espírito",
+      "path": "04 - Criaturas e Bestiário/Espírito/Espírito.md"
     },
     {
-      "basename": "Descoberta do Rei dos Vermes",
-      "path": "09 - Cronologia e História/Cronologia dos Vales/2 - Era da Ruptura/Eventos Principais/3 - Fim/Descoberta do Rei dos Vermes.md"
+      "basename": "Ficha - Yaga",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Espírito/Ficha - Yaga.md"
     },
     {
-      "basename": "Entidades Oníricas",
-      "path": "06 - Personagens/Entidades Oníricas/Entidades Oníricas.md"
+      "basename": "Yaga",
+      "path": "04 - Criaturas e Bestiário/Espírito/Yaga.md"
     },
     {
-      "basename": "O Mestre",
-      "path": "06 - Personagens/Entidades Oníricas/Inevitáveis/O Mestre.md"
+      "basename": "Graus de Perigo",
+      "path": "13 - SISTEMA DE RPG/Mestre/Graus de Perigo.md"
     },
     {
-      "basename": "Presságio",
-      "path": "06 - Personagens/Entidades Oníricas/Inevitáveis/Presságio.md"
+      "basename": "Parte 0 - Entrada",
+      "path": "08 - Campanhas/Nascimento do Orgulho/Seções/Capítulo 1/Parte 0 - Entrada.md"
+    },
+    {
+      "basename": "Parte 1B - Contenção",
+      "path": "08 - Campanhas/Nascimento do Orgulho/Seções/Capítulo 1/Parte 1 - Quarentena/Parte 1B - Contenção.md"
+    },
+    {
+      "basename": "Ferimentos Permanentes",
+      "path": "13 - SISTEMA DE RPG/Personagem Jogável/Ferimentos Permanentes.md"
+    },
+    {
+      "basename": "Pontos de Vida",
+      "path": "13 - SISTEMA DE RPG/Personagem Jogável/Recursos/Pontos de Vida.md"
+    },
+    {
+      "basename": "Pontos de Energia",
+      "path": "13 - SISTEMA DE RPG/Personagem Jogável/Recursos/Pontos de Energia.md"
+    },
+    {
+      "basename": "Estresse",
+      "path": "13 - SISTEMA DE RPG/Personagem Jogável/Recursos/Estresse.md"
+    },
+    {
+      "basename": "Descanso e Recuperação",
+      "path": "13 - SISTEMA DE RPG/Personagem Jogável/Recursos/Descanso e Recuperação.md"
+    },
+    {
+      "basename": "Colapso",
+      "path": "13 - SISTEMA DE RPG/Personagem Jogável/Recursos/Colapso.md"
     },
     {
       "basename": "Fendas no Sistema",
       "path": "13 - SISTEMA DE RPG/Pactos/Fendas no Sistema.md"
     },
     {
-      "basename": "03 - Floresta dos Lamentos",
-      "path": "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/03 - Floresta dos Lamentos/03 - Floresta dos Lamentos.md"
+      "basename": "Pactos",
+      "path": "13 - SISTEMA DE RPG/Pactos/Pactos.md"
     },
     {
-      "basename": "02 - Malaquita",
-      "path": "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/02 - Malaquita/02 - Malaquita.md"
+      "basename": "Bestiário",
+      "path": "13 - SISTEMA DE RPG/Mestre/Bestiário.md"
     },
     {
-      "basename": "01 - Ruínas de Néxora",
-      "path": "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/02 - Malaquita/01 - Ruínas de Néxora/01 - Ruínas de Néxora.md"
+      "basename": "Fungo Brilho da Lua (Luminomyces turmalis)",
+      "path": "12 - Biologia/Turmalina/Pântano de Turmalina/Plantas e Fungos/Fungo Brilho da Lua (Luminomyces turmalis).md"
     },
     {
-      "basename": "06 - Rio Eterno",
-      "path": "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/06 - Rio Eterno/06 - Rio Eterno.md"
+      "basename": "Veias de Turmalina (Mycoryza turmalis)",
+      "path": "12 - Biologia/Turmalina/Pântano de Turmalina/Plantas e Fungos/Veias de Turmalina (Mycoryza turmalis).md"
     },
     {
-      "basename": "02 - Ágata",
-      "path": "02 - Reinos e Regiões/Véu Comum/Vales/03 - Vale Luminoso Direito/02 - Ágata/02 - Ágata.md"
-    },
-    {
-      "basename": "Queda de Malaquita",
-      "path": "09 - Cronologia e História/Cronologia dos Vales/2 - Era da Ruptura/Eventos Principais/3 - Fim/Queda de Malaquita.md"
-    },
-    {
-      "basename": "Ações",
-      "path": "13 - SISTEMA DE RPG/Combate/Ações/Ações.md"
-    },
-    {
-      "basename": "Propriedades de Ações",
-      "path": "13 - SISTEMA DE RPG/Combate/Ações/Propriedades de Ações.md"
-    },
-    {
-      "basename": "Marcado",
-      "path": "13 - SISTEMA DE RPG/Personagem Jogável/Classes/Marcado.md"
-    },
-    {
-      "basename": "Herói",
-      "path": "13 - SISTEMA DE RPG/Personagem Jogável/Classes/Herói.md"
+      "basename": "Pulmões de Turmalina (Turmyces vascularis)",
+      "path": "12 - Biologia/Turmalina/Pântano de Turmalina/Plantas e Fungos/Pulmões de Turmalina (Turmyces vascularis).md"
     },
     {
       "basename": "Bracelete de Disparo",
       "path": "10 - Itens, Artefatos, Tecnologia/Armas/Bracelete de Disparo.md"
     },
     {
-      "basename": "Armas",
-      "path": "13 - SISTEMA DE RPG/Equipamento/Armas.md"
+      "basename": "Orbe de Mana",
+      "path": "10 - Itens, Artefatos, Tecnologia/Únicos/Ferramentas e Armas/Orbe de Mana.md"
     },
     {
-      "basename": "Sangrento",
-      "path": "13 - SISTEMA DE RPG/Traços e Traumas/Traços/Comuns/Sangrento/Sangrento.md"
+      "basename": "Medidor de Densidade Fundamental",
+      "path": "10 - Itens, Artefatos, Tecnologia/Únicos/Ferramentas e Armas/Tecnologia/Medidor de Densidade Fundamental.md"
     },
     {
-      "basename": "Traços",
-      "path": "13 - SISTEMA DE RPG/Traços e Traumas/Traços/Traços.md"
+      "basename": "Arcanoscópio",
+      "path": "10 - Itens, Artefatos, Tecnologia/Únicos/Ferramentas e Armas/Tecnologia/Arcanoscópio.md"
     },
     {
-      "basename": "Criação de Personagem",
-      "path": "13 - SISTEMA DE RPG/Começando a Jogar/Criação de Personagem.md"
+      "basename": "Soqueiras de Aço",
+      "path": "10 - Itens, Artefatos, Tecnologia/Armas/Por Raridade/1 - Comum/Soqueiras de Aço.md"
     },
     {
-      "basename": "Ficha - Chaga",
-      "path": "13 - SISTEMA DE RPG/Bestiário/Monstro/Amaldiçoado/Menor/Ficha - Chaga.md"
+      "basename": "Machado Simples",
+      "path": "10 - Itens, Artefatos, Tecnologia/Armas/Por Raridade/1 - Comum/Machado Simples.md"
     },
     {
-      "basename": "Chaga",
-      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Chaga.md"
+      "basename": "Faca Simples",
+      "path": "10 - Itens, Artefatos, Tecnologia/Armas/Por Raridade/1 - Comum/Faca Simples.md"
     },
     {
-      "basename": "Esquecido",
-      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Esquecido.md"
-    },
-    {
-      "basename": "Ficha - Amnésia",
-      "path": "13 - SISTEMA DE RPG/Bestiário/Monstro/Amaldiçoado/Menor/Ficha - Amnésia.md"
-    },
-    {
-      "basename": "Ruptura Cognitiva",
-      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Ruptura Cognitiva.md"
-    },
-    {
-      "basename": "Amnésia",
-      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Amnésia.md"
-    },
-    {
-      "basename": "Amaldiçoado",
-      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Amaldiçoado.md"
-    },
-    {
-      "basename": "Ficha - Cintilante Jovem",
-      "path": "13 - SISTEMA DE RPG/Bestiário/Monstro/Insectóide/Ficha - Cintilante Jovem.md"
-    },
-    {
-      "basename": "Cintilante Jovem",
-      "path": "04 - Criaturas e Bestiário/Monstro/Insectóide/Cintilante Jovem.md"
-    },
-    {
-      "basename": "Dragão",
-      "path": "04 - Criaturas e Bestiário/Monstro/Dragão/Dragão.md"
-    },
-    {
-      "basename": "Ficha - Unicórnio de Freixo",
-      "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Unicórnio de Freixo.md"
-    },
-    {
-      "basename": "Ficha - Tatu de Canhão",
-      "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Tatu de Canhão.md"
-    },
-    {
-      "basename": "Bramador",
-      "path": "04 - Criaturas e Bestiário/Fera/Bramador.md"
-    },
-    {
-      "basename": "Ficha - Bramador",
-      "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Bramador.md"
-    },
-    {
-      "basename": "Ficha - Arraia de Tormenta",
-      "path": "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Arraia de Tormenta.md"
-    },
-    {
-      "basename": "Arraia de Tormenta",
-      "path": "04 - Criaturas e Bestiário/Fera/Arraia de Tormenta.md"
+      "basename": "Espada Curta",
+      "path": "10 - Itens, Artefatos, Tecnologia/Armas/Por Raridade/1 - Comum/Espada Curta.md"
     }
   ],
   "omittedPaths": [],

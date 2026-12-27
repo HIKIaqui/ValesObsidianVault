@@ -5,4 +5,4 @@
 
 ## Descrição 
 
-Ignorar a dor nem sempre resolve o problema. Mas de vez em quando resolve.
+Ignorar a dor nem sempre resolve o problema. Mas de vez em quando resolve sim.

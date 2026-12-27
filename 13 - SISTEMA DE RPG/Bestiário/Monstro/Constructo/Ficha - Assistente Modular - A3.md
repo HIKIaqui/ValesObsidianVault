@@ -14,7 +14,7 @@ name: Assistente Modular - A3
 tipo: Constructo
 grau: 2
 hp: 25
-pe: Não informado no livro.
+pe: 5
 armadura: 4
 esquiva: 10
 atributos:
@@ -27,14 +27,13 @@ pericias:
 - name: Perícias
   desc: |-
     - Resistência +10
+    - Acrobacia +10
     - Força +5
-    - Técnica +5
-    - Acrobacia +5
+    - Porrada +5
+    - Arrancada +5
 traits:
 - name: Feito de Metal (Passiva)
   desc: +3 de Armadura quando atacado com golpes cortantes.
-- name: Sem Vontade (Passiva)
-  desc: Não é afetado por emoções ou qualquer tipo de manipulação. Não recua.
 - name: Molas de Pistão (Passiva)
   desc: Ao avançar na direção do inimigo, +1 de Precisão durante esse turno.
 - name: Escudo Retrátil (Passiva)
@@ -49,14 +48,10 @@ actions:
 fraquezas:
 - name: Observações
   desc: |-
-    Eletricidade pode dar curto nele, e Gelo pode congelar seus mecanismos. Causando Atordoado 1 sem teste de Resistência.
+    Gelo pode congelar seus mecanismos. Causando Atordoado 1 sem teste de Resistência.
 
     Insígnias Reais de Malaquita podem ser usadas para comandar eles.
 observacoes:
 - name: Criatura no mundo
   desc: '[[04 - Criaturas e Bestiário/Monstro/Constructo/Assistente Modular - A3|Assistente Modular - A3]]'
-- name: Observações da ficha
-  desc: |-
-    > [!warning] Pendência da fonte
-    > O bloco de habilidades descreve lâmina e escudo retráteis, enquanto a descrição apresenta um constructo em forma de caixa aracnídea. Conteúdo preservado conforme o PDF; conferir a correspondência entre corpo e habilidades.
 ```

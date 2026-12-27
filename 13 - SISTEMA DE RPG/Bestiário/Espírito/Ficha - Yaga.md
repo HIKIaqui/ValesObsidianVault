@@ -42,9 +42,8 @@ actions:
 - name: Mão da Yaga
   desc: Porrada | Alcance 1 | Precisão 0. Se acertar, o alvo fica retido e não pode se deslocar. A Yaga só mantém um alvo retido por vez e pode soltá-lo a qualquer momento. Ela também o solta se sofrer 20 ou mais de dano entre o início de um turno dela e o início do próximo. O alvo também pode se libertar por um efeito que o retire do alcance dela sem precisar empurrar ou abrir a mão.
 - name: Magia por Vontade
-  desc: Ação Livre | 2x Turno | A Yaga pode conjurar qualquer conjuração possível sem precisar falar ou agir de qualquer forma. Os efeitos da conjuração específica e custo em PE se aplicam normalmente. Testes de conjuração seguem sendo ignorados, mas testes de acerto não.
+  desc: Ação Livre | 1x Turno | A Yaga pode conjurar qualquer conjuração possível sem precisar falar ou agir de qualquer forma. Os efeitos da conjuração específica e custo em PE se aplicam normalmente. Testes de conjuração seguem sendo ignorados, mas testes de acerto não.
 ```
-
 ### Condução do encontro
 
 Escolha as ações e conjurações pelo que a Yaga entende ou sente naquele instante. Pode tentar alcançar alguém que reconhece, querer que um barulho cesse ou procurar uma saída. Uma lembrança familiar pode mudar o que ela quer fazer naquele momento. Se transformar um impulso em magia, resolva primeiro o efeito que corresponde ao que ela queria, mesmo que o resultado piore a situação para ela.

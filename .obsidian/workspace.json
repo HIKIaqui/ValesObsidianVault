@@ -23,15 +23,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "6fd03aa38029670a",
+    "id": "f0d2923ee99eac24",
     "type": "split",
     "children": [
       {
-        "id": "10d7a71923a4b4fe",
+        "id": "14879f750717b6e2",
         "type": "tabs",
         "children": [
           {
-            "id": "ebd891c6986a5655",
+            "id": "7859ad8b02919bb4",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -46,7 +46,7 @@
             }
           },
           {
-            "id": "e6f635c859c3cc43",
+            "id": "348ee35c92fa926f",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -63,64 +63,72 @@
             }
           },
           {
-            "id": "9ebc7b121d727e33",
+            "id": "ece90f166c64f2a8",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
               "state": {},
               "icon": "lucide-bookmark",
-              "title": "Bookmarks"
+              "title": "Marcadores"
+            }
+          },
+          {
+            "id": "c02fd872bb80b998",
+            "type": "leaf",
+            "state": {
+              "type": "recent-files",
+              "state": {},
+              "icon": "clock",
+              "title": "Recent files"
             }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 254.5
+    "width": 300
   },
   "right": {
-    "id": "f88408fec492f0d5",
+    "id": "8e64c228bc9a0794",
     "type": "split",
     "children": [
       {
-        "id": "46a83d6941457fec",
+        "id": "eb07822b6c5f7e79",
         "type": "tabs",
         "children": [
           {
-            "id": "c4a0110ae1c49036",
+            "id": "a46549b3a0a0a45d",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Seções/Sequências.canvas",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
-                "backlinkCollapsed": true,
+                "backlinkCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Sequências"
+              "title": "Links inversos"
             }
           },
           {
-            "id": "c2a6ad378dede818",
+            "id": "d6fc47725cd4008b",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "06 - NPCs/Entidades Oníricas/O Mestre.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from O Mestre"
+              "title": "Links de saída"
             }
           },
           {
-            "id": "872e9553f93d5e67",
+            "id": "e770431cef6bee41",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -131,106 +139,11 @@
                 "searchQuery": ""
               },
               "icon": "lucide-tags",
-              "title": "Tags"
+              "title": "Etiquetas"
             }
           },
           {
-            "id": "52dfcc0b0a95ccee",
-            "type": "leaf",
-            "state": {
-              "type": "outline",
-              "state": {
-                "file": "2025-11-01.md",
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-list",
-              "title": "Outline of 2025-11-01"
-            }
-          },
-          {
-            "id": "fd0bd4a0fc99defc",
-            "type": "leaf",
-            "state": {
-              "type": "calendar",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "calendar"
-            }
-          },
-          {
-            "id": "8cf747f18f7fb268",
-            "type": "leaf",
-            "state": {
-              "type": "initiative-tracker-view",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "initiative-tracker-view"
-            }
-          },
-          {
-            "id": "72d9d5725eb80475",
-            "type": "leaf",
-            "state": {
-              "type": "DICE_ROLLER_VIEW",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "DICE_ROLLER_VIEW"
-            }
-          },
-          {
-            "id": "58842a3b742a7e1d",
-            "type": "leaf",
-            "state": {
-              "type": "initiative-tracker-view",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "initiative-tracker-view"
-            }
-          },
-          {
-            "id": "0079713ab1673148",
-            "type": "leaf",
-            "state": {
-              "type": "CALENDARIUM",
-              "state": {},
-              "icon": "CALENDARIUM",
-              "title": "Calendarium"
-            }
-          },
-          {
-            "id": "541ecb405fe6b909",
-            "type": "leaf",
-            "state": {
-              "type": "CALENDARIUM",
-              "state": {},
-              "icon": "CALENDARIUM",
-              "title": "Calendarium"
-            }
-          },
-          {
-            "id": "803a1f66782783fc",
-            "type": "leaf",
-            "state": {
-              "type": "CALENDARIUM",
-              "state": {},
-              "icon": "CALENDARIUM",
-              "title": "Calendarium"
-            }
-          },
-          {
-            "id": "0ed4ae165499d0e1",
-            "type": "leaf",
-            "state": {
-              "type": "CALENDARIUM",
-              "state": {},
-              "icon": "CALENDARIUM",
-              "title": "Calendarium"
-            }
-          },
-          {
-            "id": "783b6d39b68ccb91",
+            "id": "697b6d393002f1fa",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -240,11 +153,45 @@
                 "searchQuery": ""
               },
               "icon": "lucide-archive",
-              "title": "All properties"
+              "title": "Todas as propriedades"
             }
           },
           {
-            "id": "6c08701c717a892a",
+            "id": "cdb6b59fef9ae00c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário"
+            }
+          },
+          {
+            "id": "0a69a1fc8ad14ced",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          },
+          {
+            "id": "485543025b5984dd",
+            "type": "leaf",
+            "state": {
+              "type": "rpg-manager-options",
+              "state": {},
+              "icon": "d20",
+              "title": "RPG Manager"
+            }
+          },
+          {
+            "id": "0cbd308a03e16155",
             "type": "leaf",
             "state": {
               "type": "git-view",
@@ -254,23 +201,7 @@
             }
           }
         ],
-        "currentTab": 13
-      },
-      {
-        "id": "8a5585bad8b55861",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "d96572184918b839",
-            "type": "leaf",
-            "state": {
-              "type": "fantasy-statblocks-creature-pane",
-              "state": {},
-              "icon": "skull",
-              "title": "Combatant"
-            }
-          }
-        ]
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
@@ -278,82 +209,82 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "pdf-plus:PDF++: Toggle auto-copy": false,
-      "pdf-plus:PDF++: Toggle auto-focus": false,
-      "pdf-plus:PDF++: Toggle auto-paste": false,
-      "rpg-manager:RPG Manager": false,
-      "omnisearch:Omnisearch": false,
+      "audio-recorder:Começar/parar a gravação de áudio": false,
+      "workspaces:Gerenciar leiautes da área de trabalho": false,
+      "publish:Publicar mudanças": false,
       "switcher:Abrir a troca rápida": false,
       "graph:Abrir visualização em gráfico": false,
       "canvas:Criar novo canvas": false,
       "templates:Inserir modelo": false,
       "command-palette:Abrir paleta de comandos": false,
-      "audio-recorder:Começar/parar a gravação de áudio": false,
-      "workspaces:Gerenciar leiautes da área de trabalho": false,
-      "publish:Publicar mudanças": false,
       "bases:Criar nova base": false,
-      "obsidian-leaflet-plugin:Open Leaflet Map": false,
-      "homepage:Open homepage": false,
       "obsidian-git:Open Git source control": false,
+      "homepage:Open homepage": false,
+      "omnisearch:Omnisearch": false,
+      "obsidian-leaflet-plugin:Open Leaflet Map": false,
       "obsidian-5e-statblocks:Open Creature pane": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false,
+      "rpg-manager:RPG Manager": false,
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "7859ad8b02919bb4",
   "lastOpenFiles": [
-    "06 - Personagens/Por Local/Vale Esquerdo/Citrino/Lumi a Mente.md",
+    "LICENSE",
+    "03 - Facções e Grupos/Nova Ordem.md",
     "03 - Facções e Grupos/Grande Rede.md",
+    "98 - Dev/HunterAcademyManager_Databases.md",
+    "Infecção dos Substituidores.md",
+    "Livros dos Vales.md",
+    "Homepage.canvas",
+    "Ficha - Bramador 1.md",
+    "Amaldiçoados.md",
+    "Ficha - Bramador.md",
+    "98 - Dev/Type Object.md",
     "06 - Personagens/Por Local/Vale Direito/Rubi/Kark o Coração.md",
     "04 - Criaturas e Bestiário/Monstro/Aberração/Rato Sapiente.md",
-    "04 - Criaturas e Bestiário/Monstro/Aberração/Príncipe Faminto.md",
-    "04 - Criaturas e Bestiário/Monstro/Aberração/Escarniçador.md",
-    "04 - Criaturas e Bestiário/Monstro/Aberração/Carnicidas/Carnicidas.md",
-    "04 - Criaturas e Bestiário/04 - Criaturas e Bestiário.md",
-    "03 - Facções e Grupos/Nova Ordem.md",
-    "06 - Personagens/Lendários/Mortos/Drummond de Diamante.md",
-    "13 - SISTEMA DE RPG/13 - SISTEMA DE RPG.md",
-    "13 - SISTEMA DE RPG/Pactos/Pactos.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Academia de Caçadores Ametista.md",
+    "06 - Personagens/Por Local/Vale Esquerdo/Citrino/Lumi a Mente.md",
     "06 - Personagens/Entidades Oníricas/Inevitáveis/A Peste.md",
-    "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Academia de Caçadores Ametista/Academia de Caçadores Ametista.md",
-    "09 - Cronologia e História/Cronologia dos Vales/2 - Era da Ruptura/Eventos Principais/3 - Fim/Descoberta do Rei dos Vermes.md",
-    "06 - Personagens/Entidades Oníricas/Entidades Oníricas.md",
-    "06 - Personagens/Entidades Oníricas/Inevitáveis/O Mestre.md",
     "06 - Personagens/Entidades Oníricas/Inevitáveis/Presságio.md",
-    "conflict-files-obsidian-git.md",
     "13 - SISTEMA DE RPG/Pactos/Fendas no Sistema.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/03 - Floresta dos Lamentos/03 - Floresta dos Lamentos.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/02 - Malaquita/02 - Malaquita.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/02 - Malaquita/01 - Ruínas de Néxora/01 - Ruínas de Néxora.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/02 - Vale Sombrio/06 - Rio Eterno/06 - Rio Eterno.md",
+    "13 - SISTEMA DE RPG/Pactos/Pactos.md",
     "13 - SISTEMA DE RPG/Pactos",
     "10 - Itens, Artefatos, Tecnologia/Armas/Bracelete de Disparo.md",
+    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera/Cordilheira-dos-Pregadores-Ametista.md",
+    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera/Véspera.md",
+    "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista/Véspera/Padre de Véspera.md",
+    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/02 - Citrino/Reino de Citrino/Cordilheira-dos-Pregadores-Citrino.md",
     "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista/Véspera",
     "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera",
-    "04 - Criaturas e Bestiário/Monstro/Constructo/Pas",
+    "04 - Criaturas e Bestiário/Fera/Bramador.md",
+    "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Bramador.md",
+    "04 - Criaturas e Bestiário/Fera/Arraia de Tormenta.md",
+    "13 - SISTEMA DE RPG/Bestiário/Fera/Ficha - Unicórnio de Freixo.md",
     "06 - Personagens/Por Local/Vale Esquerdo/Turmalina",
     "06 - Personagens/Por Local/Vale Esquerdo/Safira/Posto Avançado Safira",
     "06 - Personagens/Por Local/Vale Esquerdo/Safira/QG da Força Tarefa",
     "06 - Personagens/Por Local/Vale Esquerdo/Safira",
     "06 - Personagens/Por Local/Vale Esquerdo/Citrino",
     "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista/Bar do Destinlado",
-    "Homepage.canvas",
+    "06 - Personagens/Por Local/Vale Direito/Diamante",
+    "98 - Dev/Homepage.canvas",
     "atlas-vtt/assets/thumbnails/Occultist_1791776616627_5kxhbm-9c341e03.webp",
-    "atlas-vtt/assets/thumbnails/Assassin_1791776616615_pdvcg5-b998018b.webp",
     "atlas-vtt/assets/thumbnails/Knight_1791776616604_hwoj2o-928a2821.webp",
+    "atlas-vtt/assets/thumbnails/Assassin_1791776616615_pdvcg5-b998018b.webp",
+    "atlas-vtt/assets/thumbnails/Paladin_1791776616543_h73jbt-5cfc6538.webp",
     "atlas-vtt/assets/thumbnails/Wizard_1791776616593_zwmlzh-49cfee6b.webp",
     "atlas-vtt/assets/thumbnails/Warlock_1791776616580_h2ejj8-991fc970.webp",
-    "atlas-vtt/assets/thumbnails/Rogue_1791776616568_ix366z-07f0cb34.webp",
     "atlas-vtt/assets/thumbnails/Ranger_1791776616556_hw82lz-0cde2391.webp",
-    "atlas-vtt/assets/thumbnails/Paladin_1791776616543_h73jbt-5cfc6538.webp",
     "atlas-vtt/assets/thumbnails/Cleric_1791776616519_kzps15-8e1de808.webp",
     "atlas-vtt/assets/thumbnails/Fighter_1791776616531_t5z8bw-77d8d7fb.webp",
+    "atlas-vtt/assets/thumbnails/Rogue_1791776616568_ix366z-07f0cb34.webp",
     "08 - Campanhas/O Chamado dos Vermes/Seções/Sequências.canvas",
-    "09 - Cronologia e História/Linha do Tempo.canvas",
     "98 - Dev/Lost World (Não Vales. Ignora.)/LOST WORLD PROGRESSION TREE.canvas",
-    "Sem título.canvas",
     "07 - Contratos/Lado Esquerdo/Safira/Os Cadáveres em Limai/Investigação/Quadro Investigativo.canvas",
-    "Home.canvas",
-    "Seções/Sequências.canvas"
+    "98 - Dev/Lost World/LOST WORLD PROGRESSION TREE.canvas",
+    "09 - Cronologia e História/Linha do Tempo.canvas",
+    "08 - Campanhas/Seções/Sequências.canvas"
   ]
 }
