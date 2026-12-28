@@ -14,8 +14,7 @@ Sua presença explica inúmeros desaparecimentos sem corpo, e sua caça rápida 
 
 # Habitat
 
-Tende a fazer ninho em cavernas ou outros locais fechados e isolados similares, com entradas de difícil passagem.
-
+Tende a fazer ninho em cavernas ou outros locais fechados e isolados, onde entradas são quase sempre apenas frestas. Esses ninhos tendem a ser feitos próximos de locais com possíveis vítimas, o que facilita que o Bicho Papão se alimente discretamente sem precisar se mover para muito longe.
 
 ## Ficha no RPG
 
