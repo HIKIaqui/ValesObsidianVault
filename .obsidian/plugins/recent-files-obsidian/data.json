@@ -1,6 +1,98 @@
 {
   "recentFiles": [
     {
+      "basename": "Cheiro Forte",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Cheiro Forte.md"
+    },
+    {
+      "basename": "Confusão",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Confusão.md"
+    },
+    {
+      "basename": "Caído",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Caído.md"
+    },
+    {
+      "basename": "Cegueira Temporária",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Cegueira Temporária.md"
+    },
+    {
+      "basename": "Envenenamento Grave",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Envenenamento Grave.md"
+    },
+    {
+      "basename": "Envenenamento Leve",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Envenenamento Leve.md"
+    },
+    {
+      "basename": "Agarrado",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Agarrado.md"
+    },
+    {
+      "basename": "Atordoado",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Atordoado.md"
+    },
+    {
+      "basename": "Náusea",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Náusea.md"
+    },
+    {
+      "basename": "Fratura",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Fratura.md"
+    },
+    {
+      "basename": "Ligamento Estourado",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Ligamento Estourado.md"
+    },
+    {
+      "basename": "Olhos Irritados",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Olhos Irritados.md"
+    },
+    {
+      "basename": "Febre",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Febre.md"
+    },
+    {
+      "basename": "Falta de Oxigênio",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Falta de Oxigênio.md"
+    },
+    {
+      "basename": "Encharcado",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Efeitos/Encharcado.md"
+    },
+    {
+      "basename": "Em Ordem",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Efeitos/Em Ordem.md"
+    },
+    {
+      "basename": "Dominando",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Efeitos/Dominando.md"
+    },
+    {
+      "basename": "Consumíveis",
+      "path": "13 - SISTEMA DE RPG/Equipamento/Consumíveis.md"
+    },
+    {
+      "basename": "Armas",
+      "path": "13 - SISTEMA DE RPG/Equipamento/Armas.md"
+    },
+    {
+      "basename": "Armaduras",
+      "path": "13 - SISTEMA DE RPG/Equipamento/Armaduras.md"
+    },
+    {
+      "basename": "Carnicida",
+      "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Carnicidas/Carnicida.md"
+    },
+    {
+      "basename": "Carniceiro",
+      "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Carnicidas/Carniceiro.md"
+    },
+    {
+      "basename": "Carnicidas",
+      "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Carnicidas/Carnicidas.md"
+    },
+    {
       "basename": "Bicho-Papão",
       "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Bicho-Papão.md"
     },
@@ -9,16 +101,20 @@
       "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Bobo da Floresta.md"
     },
     {
-      "basename": "Afogador",
-      "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Afogador.md"
+      "basename": "Escarniçador",
+      "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Escarniçador.md"
     },
     {
       "basename": "Príncipe Faminto",
       "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Príncipe Faminto.md"
     },
     {
-      "basename": "Escarniçador",
-      "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Escarniçador.md"
+      "basename": "Rato Sapiente",
+      "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Rato Sapiente.md"
+    },
+    {
+      "basename": "Afogador",
+      "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Afogador.md"
     },
     {
       "basename": "Traumas",
@@ -31,14 +127,6 @@
     {
       "basename": "Brutalidade",
       "path": "13 - SISTEMA DE RPG/Traços e Traumas/Traços/Comuns/Sangrento/Brutalidade.md"
-    },
-    {
-      "basename": "Olhos Irritados",
-      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Olhos Irritados.md"
-    },
-    {
-      "basename": "Caído",
-      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Caído.md"
     },
     {
       "basename": "Amaldiçoado",
@@ -111,94 +199,6 @@
     {
       "basename": "Espreitador",
       "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Médio/Espreitador.md"
-    },
-    {
-      "basename": "Amálgama",
-      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Maior/Amálgama.md"
-    },
-    {
-      "basename": "Esquecido",
-      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Esquecido.md"
-    },
-    {
-      "basename": "Grande Rede",
-      "path": "03 - Facções e Grupos/Grande Rede.md"
-    },
-    {
-      "basename": "Demônios de Vanadinita Nômades",
-      "path": "03 - Facções e Grupos/Demônios de Vanadinita Nômades.md"
-    },
-    {
-      "basename": "Nova Ordem",
-      "path": "03 - Facções e Grupos/Nova Ordem.md"
-    },
-    {
-      "basename": "Kark o Coração",
-      "path": "06 - Personagens/Por Local/Vale Direito/Rubi/Kark o Coração.md"
-    },
-    {
-      "basename": "Carnicidas",
-      "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Carnicidas/Carnicidas.md"
-    },
-    {
-      "basename": "Constructo",
-      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Constructo.md"
-    },
-    {
-      "basename": "Insectóide",
-      "path": "04 - Criaturas e Bestiário/Monstro/Insectóide/Insectóide.md"
-    },
-    {
-      "basename": "Monstro",
-      "path": "04 - Criaturas e Bestiário/Monstro/Monstro.md"
-    },
-    {
-      "basename": "Lembrado",
-      "path": "04 - Criaturas e Bestiário/Espírito/Lembrado.md"
-    },
-    {
-      "basename": "Corrompido",
-      "path": "04 - Criaturas e Bestiário/Espírito/Corrompido.md"
-    },
-    {
-      "basename": "Fada",
-      "path": "04 - Criaturas e Bestiário/Espírito/Fada.md"
-    },
-    {
-      "basename": "Espírito",
-      "path": "04 - Criaturas e Bestiário/Espírito/Espírito.md"
-    },
-    {
-      "basename": "Ficha - Yaga",
-      "path": "13 - SISTEMA DE RPG/Bestiário/Espírito/Ficha - Yaga.md"
-    },
-    {
-      "basename": "Yaga",
-      "path": "04 - Criaturas e Bestiário/Espírito/Yaga.md"
-    },
-    {
-      "basename": "Graus de Perigo",
-      "path": "13 - SISTEMA DE RPG/Mestre/Graus de Perigo.md"
-    },
-    {
-      "basename": "Parte 0 - Entrada",
-      "path": "08 - Campanhas/Nascimento do Orgulho/Seções/Capítulo 1/Parte 0 - Entrada.md"
-    },
-    {
-      "basename": "Parte 1B - Contenção",
-      "path": "08 - Campanhas/Nascimento do Orgulho/Seções/Capítulo 1/Parte 1 - Quarentena/Parte 1B - Contenção.md"
-    },
-    {
-      "basename": "Ferimentos Permanentes",
-      "path": "13 - SISTEMA DE RPG/Personagem Jogável/Ferimentos Permanentes.md"
-    },
-    {
-      "basename": "Pontos de Vida",
-      "path": "13 - SISTEMA DE RPG/Personagem Jogável/Recursos/Pontos de Vida.md"
-    },
-    {
-      "basename": "Pontos de Energia",
-      "path": "13 - SISTEMA DE RPG/Personagem Jogável/Recursos/Pontos de Energia.md"
     }
   ],
   "omittedPaths": [],
