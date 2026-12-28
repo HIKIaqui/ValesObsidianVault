@@ -1,12 +1,32 @@
 {
   "recentFiles": [
     {
-      "basename": "Precisão",
-      "path": "13 - SISTEMA DE RPG/Combate/Precisão.md"
+      "basename": "Cegueira",
+      "path": "13 - SISTEMA DE RPG/Traços e Traumas/Traços/Especiais/Cegueira.md"
+    },
+    {
+      "basename": "Sangrento",
+      "path": "13 - SISTEMA DE RPG/Traços e Traumas/Traços/Comuns/Sangrento/Sangrento.md"
+    },
+    {
+      "basename": "Brutalidade",
+      "path": "13 - SISTEMA DE RPG/Traços e Traumas/Traços/Comuns/Sangrento/Brutalidade.md"
+    },
+    {
+      "basename": "Traços",
+      "path": "13 - SISTEMA DE RPG/Traços e Traumas/Traços/Traços.md"
     },
     {
       "basename": "Cegueira Temporária",
       "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Cegueira Temporária.md"
+    },
+    {
+      "basename": "Caído",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Caído.md"
+    },
+    {
+      "basename": "Precisão",
+      "path": "13 - SISTEMA DE RPG/Combate/Precisão.md"
     },
     {
       "basename": "Atributos e Perícias",
@@ -23,10 +43,6 @@
     {
       "basename": "Mente",
       "path": "13 - SISTEMA DE RPG/Atributos e Perícias/Mente.md"
-    },
-    {
-      "basename": "Caído",
-      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Caído.md"
     },
     {
       "basename": "Cheiro Forte",
@@ -177,28 +193,12 @@
       "path": "13 - SISTEMA DE RPG/Traços e Traumas/Traumas.md"
     },
     {
-      "basename": "Sem título",
-      "path": "13 - SISTEMA DE RPG/Traços e Traumas/Traços/Especiais/Sem título.md"
-    },
-    {
-      "basename": "Brutalidade",
-      "path": "13 - SISTEMA DE RPG/Traços e Traumas/Traços/Comuns/Sangrento/Brutalidade.md"
-    },
-    {
       "basename": "Amaldiçoado",
       "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Amaldiçoado.md"
     },
     {
       "basename": "Abominação",
       "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Abominação.md"
-    },
-    {
-      "basename": "Broto",
-      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Broto.md"
-    },
-    {
-      "basename": "Dríade",
-      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Dríade.md"
     }
   ],
   "omittedPaths": [],

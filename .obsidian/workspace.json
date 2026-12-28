@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "13 - SISTEMA DE RPG/Combate/Precisão.md",
+                "file": "13 - SISTEMA DE RPG/Traços e Traumas/Traços/Especiais/Cegueira.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -30,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Precisão"
+              "title": "Cegueira"
             }
           }
         ]
@@ -248,12 +248,17 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "13 - SISTEMA DE RPG/Traços e Traumas/Traços/Comuns/Sangrento/Sangrento.md",
+    "13 - SISTEMA DE RPG/Traços e Traumas/Traços/Comuns/Sangrento/Brutalidade.md",
+    "13 - SISTEMA DE RPG/Traços e Traumas/Traços/Especiais/Cegueira.md",
+    "13 - SISTEMA DE RPG/Traços e Traumas/Traços/Traços.md",
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Cegueira Temporária.md",
+    "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Caído.md",
+    "13 - SISTEMA DE RPG/Combate/Precisão.md",
     "13 - SISTEMA DE RPG/Atributos e Perícias/Atributos e Perícias.md",
     "13 - SISTEMA DE RPG/Atributos e Perícias/Agilidade.md",
     "13 - SISTEMA DE RPG/Atributos e Perícias/Constituição.md",
     "13 - SISTEMA DE RPG/Atributos e Perícias/Mente.md",
-    "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Caído.md",
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Cheiro Forte.md",
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Confusão.md",
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Envenenamento Grave.md",
@@ -269,11 +274,6 @@
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Olhos Irritados.md",
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Mutilação.md",
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Necrose.md",
-    "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Febre.md",
-    "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Atordoado.md",
-    "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Agarrado.md",
-    "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Únicas/Porta da Morte.md",
-    "13 - SISTEMA DE RPG/Combate/Ações/Ações.md",
     "13 - SISTEMA DE RPG/Traços e Traumas/Traços/De Criaturas",
     "13 - SISTEMA DE RPG/Traços e Traumas/Traços/Sem título",
     "LICENSE",
