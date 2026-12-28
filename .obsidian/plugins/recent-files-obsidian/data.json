@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "Bobo da Floresta",
+      "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Bobo da Floresta.md"
+    },
+    {
+      "basename": "Afogador",
+      "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Afogador.md"
+    },
+    {
       "basename": "Traumas",
       "path": "13 - SISTEMA DE RPG/Traços e Traumas/Traumas.md"
     },
@@ -117,10 +125,6 @@
       "path": "06 - Personagens/Por Local/Vale Direito/Rubi/Kark o Coração.md"
     },
     {
-      "basename": "Afogador",
-      "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Afogador.md"
-    },
-    {
       "basename": "Carnicidas",
       "path": "04 - Criaturas e Bestiário/Monstro/Aberração/Carnicidas/Carnicidas.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Colapso",
       "path": "13 - SISTEMA DE RPG/Personagem Jogável/Recursos/Colapso.md"
-    },
-    {
-      "basename": "Fendas no Sistema",
-      "path": "13 - SISTEMA DE RPG/Pactos/Fendas no Sistema.md"
     }
   ],
   "omittedPaths": [],
