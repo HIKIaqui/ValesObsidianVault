@@ -11,6 +11,12 @@ tags:
 
 Sua presença explica inúmeros desaparecimentos sem corpo, e sua caça rápida alimenta lendas rurais que tentam dar sentido ao terror que deixa para trás.
 
+
+# Habitat
+
+Tende a fazer ninho em cavernas ou outros locais fechados e isolados similares, com entradas de difícil passagem.
+
+
 ## Ficha no RPG
 
 [[13 - SISTEMA DE RPG/Bestiário/Monstro/Aberração/Ficha - Bicho-Papão|Ficha - Bicho-Papão]]
