@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Cegueira Temporária.md",
+                "file": "13 - SISTEMA DE RPG/Combate/Precisão.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -30,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Cegueira Temporária"
+              "title": "Precisão"
             }
           }
         ]
@@ -248,6 +248,11 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Cegueira Temporária.md",
+    "13 - SISTEMA DE RPG/Atributos e Perícias/Atributos e Perícias.md",
+    "13 - SISTEMA DE RPG/Atributos e Perícias/Agilidade.md",
+    "13 - SISTEMA DE RPG/Atributos e Perícias/Constituição.md",
+    "13 - SISTEMA DE RPG/Atributos e Perícias/Mente.md",
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Caído.md",
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Cheiro Forte.md",
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Confusão.md",
@@ -265,15 +270,10 @@
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Mutilação.md",
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Necrose.md",
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Febre.md",
-    "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Cegueira Temporária.md",
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Atordoado.md",
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Agarrado.md",
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Únicas/Porta da Morte.md",
     "13 - SISTEMA DE RPG/Combate/Ações/Ações.md",
-    "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Ruptura Cognitiva.md",
-    "13 - SISTEMA DE RPG/Condições e Efeitos/Efeitos/Encharcado.md",
-    "13 - SISTEMA DE RPG/Condições e Efeitos/Efeitos/Em Ordem.md",
-    "13 - SISTEMA DE RPG/Condições e Efeitos/Efeitos/Dominando.md",
     "13 - SISTEMA DE RPG/Traços e Traumas/Traços/De Criaturas",
     "13 - SISTEMA DE RPG/Traços e Traumas/Traços/Sem título",
     "LICENSE",

@@ -1,8 +1,28 @@
 {
   "recentFiles": [
     {
+      "basename": "Precisão",
+      "path": "13 - SISTEMA DE RPG/Combate/Precisão.md"
+    },
+    {
       "basename": "Cegueira Temporária",
       "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Cegueira Temporária.md"
+    },
+    {
+      "basename": "Atributos e Perícias",
+      "path": "13 - SISTEMA DE RPG/Atributos e Perícias/Atributos e Perícias.md"
+    },
+    {
+      "basename": "Agilidade",
+      "path": "13 - SISTEMA DE RPG/Atributos e Perícias/Agilidade.md"
+    },
+    {
+      "basename": "Constituição",
+      "path": "13 - SISTEMA DE RPG/Atributos e Perícias/Constituição.md"
+    },
+    {
+      "basename": "Mente",
+      "path": "13 - SISTEMA DE RPG/Atributos e Perícias/Mente.md"
     },
     {
       "basename": "Caído",
@@ -179,26 +199,6 @@
     {
       "basename": "Dríade",
       "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Dríade.md"
-    },
-    {
-      "basename": "Passante",
-      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Passante.md"
-    },
-    {
-      "basename": "Ficha - Assistente Modular - A3",
-      "path": "13 - SISTEMA DE RPG/Bestiário/Monstro/Constructo/Ficha - Assistente Modular - A3.md"
-    },
-    {
-      "basename": "Assistente Modular - A3",
-      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Assistente Modular - A3.md"
-    },
-    {
-      "basename": "Soldado de Cobre - M1",
-      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Soldado de Cobre - M1.md"
-    },
-    {
-      "basename": "04 - Criaturas e Bestiário",
-      "path": "04 - Criaturas e Bestiário/04 - Criaturas e Bestiário.md"
     }
   ],
   "omittedPaths": [],

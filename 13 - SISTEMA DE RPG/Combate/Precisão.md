@@ -1,5 +1,3 @@
-# Precisão
-
 Precisão modifica a quantidade de dados do [[Testes e Rolagens#Teste de Acerto|Teste de Acerto]].
 
 $$
@@ -8,6 +6,6 @@ $$
 
 Uma Precisão de +1 acrescenta um dado ao teste. Uma Precisão negativa remove dados.
 
-**Exemplo:** uma arma de Porrada com Precisão -1, usada por alguém com Constituição 2, resulta em 1d20 de acerto.
+**Exemplo:** uma arma de [[Constituição|Porrada]] com Precisão -1, usada por alguém com [[Constituição]] 2, resulta em 1d20 de acerto.
 
 Os bônus de Perícia são distintos da Precisão e seguem [[Testes e Rolagens]].
