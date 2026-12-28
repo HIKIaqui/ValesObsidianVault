@@ -7,7 +7,7 @@ Traumas são marcas permanentes deixadas por eventos intensos ou pelo desgaste m
 Sempre que fizer um teste de [[Mente|Vontade]], o personagem recebe um novo Trauma se:
 
 1. Falhar no teste; e
-2. Qualquer dado rolado mostrar **1**, mesmo em rolagens extras de vantagem ou desvantagem e mesmo que esse dado não seja utilizado no resultado final.
+2. A maioria dos dados rolados mostrar **1**, mesmo em rolagens extras de vantagem ou desvantagem e mesmo que esses dados não sejam utilizados no resultado final.
 
 O Mestre escolhe o Trauma conforme a situação vivida.
 
