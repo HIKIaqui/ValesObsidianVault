@@ -1,20 +1,20 @@
 {
   "recentFiles": [
     {
-      "basename": "Cheiro Forte",
-      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Cheiro Forte.md"
-    },
-    {
-      "basename": "Confusão",
-      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Confusão.md"
+      "basename": "Cegueira Temporária",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Cegueira Temporária.md"
     },
     {
       "basename": "Caído",
       "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Caído.md"
     },
     {
-      "basename": "Cegueira Temporária",
-      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Cegueira Temporária.md"
+      "basename": "Cheiro Forte",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Cheiro Forte.md"
+    },
+    {
+      "basename": "Confusão",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Confusão.md"
     },
     {
       "basename": "Envenenamento Grave",
@@ -25,36 +25,72 @@
       "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Envenenamento Leve.md"
     },
     {
-      "basename": "Agarrado",
-      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Agarrado.md"
-    },
-    {
-      "basename": "Atordoado",
-      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Atordoado.md"
-    },
-    {
-      "basename": "Náusea",
-      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Náusea.md"
-    },
-    {
-      "basename": "Fratura",
-      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Fratura.md"
+      "basename": "Falta de Oxigênio",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Falta de Oxigênio.md"
     },
     {
       "basename": "Ligamento Estourado",
       "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Ligamento Estourado.md"
     },
     {
+      "basename": "Fratura",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Fratura.md"
+    },
+    {
+      "basename": "Náusea",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Náusea.md"
+    },
+    {
+      "basename": "Paralisia Parcial",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Paralisia Parcial.md"
+    },
+    {
+      "basename": "Sangramento",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Sangramento.md"
+    },
+    {
+      "basename": "Queimadura",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Queimadura.md"
+    },
+    {
+      "basename": "Pressionado",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Pressionado.md"
+    },
+    {
       "basename": "Olhos Irritados",
       "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Olhos Irritados.md"
+    },
+    {
+      "basename": "Mutilação",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Mutilação.md"
+    },
+    {
+      "basename": "Necrose",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Necrose.md"
     },
     {
       "basename": "Febre",
       "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Febre.md"
     },
     {
-      "basename": "Falta de Oxigênio",
-      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Falta de Oxigênio.md"
+      "basename": "Atordoado",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Atordoado.md"
+    },
+    {
+      "basename": "Agarrado",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Agarrado.md"
+    },
+    {
+      "basename": "Porta da Morte",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Únicas/Porta da Morte.md"
+    },
+    {
+      "basename": "Ações",
+      "path": "13 - SISTEMA DE RPG/Combate/Ações/Ações.md"
+    },
+    {
+      "basename": "Ruptura Cognitiva",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Ruptura Cognitiva.md"
     },
     {
       "basename": "Encharcado",
@@ -163,42 +199,6 @@
     {
       "basename": "04 - Criaturas e Bestiário",
       "path": "04 - Criaturas e Bestiário/04 - Criaturas e Bestiário.md"
-    },
-    {
-      "basename": "07 - Contratos",
-      "path": "07 - Contratos/07 - Contratos.md"
-    },
-    {
-      "basename": "Unicórnio de Freixo",
-      "path": "04 - Criaturas e Bestiário/Fera/Unicórnio de Freixo.md"
-    },
-    {
-      "basename": "Tucho de Bico Amarelo",
-      "path": "04 - Criaturas e Bestiário/Fera/Tucho de Bico Amarelo.md"
-    },
-    {
-      "basename": "Fera",
-      "path": "04 - Criaturas e Bestiário/Fera/Fera.md"
-    },
-    {
-      "basename": "Macaco Artilheiro",
-      "path": "04 - Criaturas e Bestiário/Fera/Macaco Artilheiro.md"
-    },
-    {
-      "basename": "Aranha Arco-Íris",
-      "path": "04 - Criaturas e Bestiário/Monstro/Insectóide/Aranha Arco-Íris.md"
-    },
-    {
-      "basename": "Bico de Vidro",
-      "path": "04 - Criaturas e Bestiário/Fera/Bico de Vidro.md"
-    },
-    {
-      "basename": "Pseudo-Unicórnio",
-      "path": "04 - Criaturas e Bestiário/Monstro/Insectóide/Pseudo-Unicórnio.md"
-    },
-    {
-      "basename": "Espreitador",
-      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Médio/Espreitador.md"
     }
   ],
   "omittedPaths": [],
