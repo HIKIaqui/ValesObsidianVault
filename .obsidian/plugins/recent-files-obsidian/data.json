@@ -1,6 +1,26 @@
 {
   "recentFiles": [
     {
+      "basename": "Amaldiçoado",
+      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Amaldiçoado.md"
+    },
+    {
+      "basename": "Abominação",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Abominação.md"
+    },
+    {
+      "basename": "Broto",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Broto.md"
+    },
+    {
+      "basename": "Dríade",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Dríade.md"
+    },
+    {
+      "basename": "Passante",
+      "path": "04 - Criaturas e Bestiário/Monstro/Constructo/Passante.md"
+    },
+    {
       "basename": "Ficha - Assistente Modular - A3",
       "path": "13 - SISTEMA DE RPG/Bestiário/Monstro/Constructo/Ficha - Assistente Modular - A3.md"
     },
@@ -59,10 +79,6 @@
     {
       "basename": "Esquecido",
       "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Esquecido.md"
-    },
-    {
-      "basename": "Amaldiçoado",
-      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Amaldiçoado.md"
     },
     {
       "basename": "Grande Rede",
@@ -183,22 +199,6 @@
     {
       "basename": "Pulmões de Turmalina (Turmyces vascularis)",
       "path": "12 - Biologia/Turmalina/Pântano de Turmalina/Plantas e Fungos/Pulmões de Turmalina (Turmyces vascularis).md"
-    },
-    {
-      "basename": "Bracelete de Disparo",
-      "path": "10 - Itens, Artefatos, Tecnologia/Armas/Bracelete de Disparo.md"
-    },
-    {
-      "basename": "Orbe de Mana",
-      "path": "10 - Itens, Artefatos, Tecnologia/Únicos/Ferramentas e Armas/Orbe de Mana.md"
-    },
-    {
-      "basename": "Medidor de Densidade Fundamental",
-      "path": "10 - Itens, Artefatos, Tecnologia/Únicos/Ferramentas e Armas/Tecnologia/Medidor de Densidade Fundamental.md"
-    },
-    {
-      "basename": "Arcanoscópio",
-      "path": "10 - Itens, Artefatos, Tecnologia/Únicos/Ferramentas e Armas/Tecnologia/Arcanoscópio.md"
     }
   ],
   "omittedPaths": [],

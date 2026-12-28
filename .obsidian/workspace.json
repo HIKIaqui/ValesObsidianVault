@@ -11,10 +11,26 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Amaldiçoado.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Amaldiçoado"
             }
           }
         ]
@@ -232,6 +248,10 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "04 - Criaturas e Bestiário/Monstro/Constructo/Abominação.md",
+    "04 - Criaturas e Bestiário/Monstro/Constructo/Broto.md",
+    "04 - Criaturas e Bestiário/Monstro/Constructo/Dríade.md",
+    "04 - Criaturas e Bestiário/Monstro/Constructo/Passante.md",
     "13 - SISTEMA DE RPG/Bestiário/Monstro/Constructo/Ficha - Assistente Modular - A3.md",
     "04 - Criaturas e Bestiário/Monstro/Constructo/Assistente Modular - A3.md",
     "04 - Criaturas e Bestiário/Monstro/Constructo/Soldado de Cobre - M1.md",
@@ -257,10 +277,6 @@
     "13 - SISTEMA DE RPG/Pactos/Pactos.md",
     "13 - SISTEMA DE RPG/Pactos",
     "10 - Itens, Artefatos, Tecnologia/Armas/Bracelete de Disparo.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera/Cordilheira-dos-Pregadores-Ametista.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera/Véspera.md",
-    "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista/Véspera/Padre de Véspera.md",
-    "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/02 - Citrino/Reino de Citrino/Cordilheira-dos-Pregadores-Citrino.md",
     "06 - Personagens/Por Local/Vale Esquerdo/Ametista/Reino de Ametista/Véspera",
     "02 - Reinos e Regiões/Véu Comum/Vales/01 - Vale Luminoso Esquerdo/01 - Ametista/Reino de Ametista/Véspera",
     "06 - Personagens/Por Local/Vale Esquerdo/Turmalina",
