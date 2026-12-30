@@ -18,6 +18,7 @@ As atividades possíveis são organizadas em [[Ações]]. O movimento utiliza [[
 ## Ataques e Defesa
 
 - [[Ataques]]
+- [[13 - SISTEMA DE RPG/Combate/Furtividade|Furtividade]]
 - [[Precisão]]
 - [[Esquiva]]
 - [[Crítico]]
