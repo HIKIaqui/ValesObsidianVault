@@ -11,10 +11,26 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "13 - SISTEMA DE RPG/Combate/Furtividade.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Furtividade"
             }
           }
         ]
@@ -232,6 +248,8 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "13 - SISTEMA DE RPG/Combate/Combate.md",
+    "13 - SISTEMA DE RPG/Combate/Furtividade.md",
     "13 - SISTEMA DE RPG/Bestiário/Monstro/Amaldiçoado/Menor/Ficha-Desfigurado.md",
     "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Desfigurado.md",
     "13 - SISTEMA DE RPG/Combate/Ações/Lista de Ações/Ações Comuns/Corrigir Falha.md",
@@ -256,8 +274,6 @@
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Envenenamento Leve.md",
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Falta de Oxigênio.md",
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Ligamento Estourado.md",
-    "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Fratura.md",
-    "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Náusea.md",
     "13 - SISTEMA DE RPG/Traços e Traumas/Traços/De Criaturas",
     "13 - SISTEMA DE RPG/Traços e Traumas/Traços/Sem título",
     "LICENSE",
