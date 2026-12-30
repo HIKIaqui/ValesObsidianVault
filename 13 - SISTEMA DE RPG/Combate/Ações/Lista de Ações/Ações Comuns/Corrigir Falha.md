@@ -1,0 +1,3 @@
+**Tipo:** [[Ações|Ação]]
+
+Restaura 

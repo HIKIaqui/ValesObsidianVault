@@ -1,8 +1,16 @@
 {
   "recentFiles": [
     {
-      "basename": "Recarregar 1",
-      "path": "13 - SISTEMA DE RPG/Combate/Ações/Lista de Ações/Ações Comuns/Recarregar 1.md"
+      "basename": "Corrigir Falha",
+      "path": "13 - SISTEMA DE RPG/Combate/Ações/Lista de Ações/Ações Comuns/Corrigir Falha.md"
+    },
+    {
+      "basename": "Preparar",
+      "path": "13 - SISTEMA DE RPG/Combate/Ações/Lista de Ações/Ações Comuns/Preparar.md"
+    },
+    {
+      "basename": "Ações",
+      "path": "13 - SISTEMA DE RPG/Combate/Ações/Ações.md"
     },
     {
       "basename": "Recarregar",
@@ -191,14 +199,6 @@
     {
       "basename": "Entre a Multidão",
       "path": "13 - SISTEMA DE RPG/Combate/Técnicas/Comuns/Entre a Multidão.md"
-    },
-    {
-      "basename": "Estocada Precisa",
-      "path": "13 - SISTEMA DE RPG/Combate/Técnicas/Comuns/Estocada Precisa.md"
-    },
-    {
-      "basename": "Investida Ofensiva",
-      "path": "13 - SISTEMA DE RPG/Combate/Técnicas/Comuns/Investida Ofensiva.md"
     }
   ],
   "omittedPaths": [],
