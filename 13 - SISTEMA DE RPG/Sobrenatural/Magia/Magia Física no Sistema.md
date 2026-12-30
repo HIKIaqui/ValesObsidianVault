@@ -24,7 +24,7 @@ Vários feitiços podem ser fundidos em uma conjuração. Seus custos e efeitos 
 
 ### Elek
 
-2 ~~M~~ | Invocar eletricidade. Causa 1d6 de Dano Elétrico que ignora armadura. O dano final dobra em alvos molhados. O feitiço se desfaz no final do turno.
+2 ~~M~~ | Invocar eletricidade. Causa 1d6 de Dano Elétrico que ignora armadura. Contra um alvo [[Molhado]] dobra os Dados de Dano. O feitiço se desfaz no final do turno.
 
 ### Aqua
 
@@ -48,10 +48,10 @@ Vários feitiços podem ser fundidos em uma conjuração. Seus custos e efeitos 
 
 ### Silv
 
-2 ~~M~~ | Invocar plantas para diversos propósitos. Pode agarrar alvo inimigo, aplicando “Atordoado 1” (Resistência Dif.15 (+5 por Pefro)). A planta tem 10 PV e 0 Armadura. Pode ser usada para bloquear passagem.
+2 ~~M~~ | Invocar plantas para diversos propósitos. Pode agarrar alvo inimigo, aplicando “[[Atordoado]] 1” (Resistência Dif.15 (+5 por Pefro)). A planta tem 10 PV e 0 Armadura. Pode ser usada para bloquear passagem.
 
 ### Petre
 
-2 ~~M~~ | Invoca pedra. Causa 2d4 de Dano em impacto se arremessada. A pedra tem 6 PV e 2 Armadura. A pedra sofre dano igual ao dano que causa, caso cause dano a algo.
+2 ~~M~~ | Invoca pedra. Causa 2d4 de [[Tipos de Dano|Dano de Impacto]] se arremessada. A pedra tem 6 PV e 2 Armadura. A pedra sofre dano igual ao dano que causa, caso cause dano a algo.
 
 Consulte [[Magia no Sistema]], [[Mana no Sistema]], [[Métodos de Conjuração]] e [[Runas de Conjuração]].

@@ -61,9 +61,9 @@ Sabe usar suas ferramentas de forma precisa.
 
 **Escolha 1 Característica.**
 
-**Abrir Ferida:** Todo golpe com arma cortante de Técnica aplica 1 acúmulo de [[Sangramento]] no inimigo para cada dado de dano do ataque.
+**Abrir Ferida:** Todo golpe com arma cortante de Técnica aplica 1 acúmulo de [[Sangramento]] no inimigo para cada Dado de Dano do ataque.
 
-**Socorro Imediato:** Pode gastar 2 PE para aplicar primeiros socorros logo após um aliado ser acertado, fora do seu turno, como ação livre.
+**Socorro Imediato:** Reação | 2 [[Pontos de Energia|PE]] | Pode aplicar primeiros socorros logo após um aliado ser acertado.
 
 ## Nível 3 — Doutor
 

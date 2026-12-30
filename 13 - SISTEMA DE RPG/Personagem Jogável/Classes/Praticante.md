@@ -21,9 +21,9 @@ Palavras mágicas tem poder, mas também tem um custo ainda maior. Você passou 
 
 Para cada característica escolhida, escolha também **1 Trauma**.
 
-**Acostumado a Mana:** Toda conjuração que não usar Pefro custa -1 ~~M~~.
+**Acostumado a Mana:** Toda conjuração que não usar [[Runas de Conjuração|Pefro]] custa -1 ~~M~~.
 
-**Sobrecarga de Mana:** Pode escolher sobrecarregar uma conjuração ao conjurar, recebendo +1 Dado para os testes. Porém, para cada dado que cair em um valor menor ou igual a 10, você recebe 1 de dano que ignora armadura.
+**Sobrecarga de Mana:** Pode escolher sobrecarregar uma conjuração ao conjurar, recebendo +1 Dado de Conjuração. Porém, para cada dado que cair em um valor menor ou igual a 10, você recebe 1 de dano que ignora armadura.
 
 **Inscrição Bruta:** Consegue desenhar runas na pele com tinta a base de mana ou sangue. Cada desenho diminui o custo de conjuração em -1 ~~M~~. Porém, ao falhar em conjurar, para cada runa desenhada em seu corpo, recebe +1 de Estresse.
 
@@ -39,11 +39,11 @@ Para cada característica escolhida, escolha também **1 Trauma**.
 
 **Escolha 3.**
 
-**Bastão Longo Runado:** Porrada ou Técnica | 2M | Dano 2d4 | Precisão 0 | Crítico 20 | Peso 3 | Runde tem metade do custo de mana quando conjurado nesse equipamento.
+**Bastão Longo Runado:** Porrada ou Técnica | 2M | Dano 2d4 | Precisão 0 | Crítico 20 | Peso 3 | Runde custa -1 ~~M~~ quando conjurado nesse equipamento.
 
 **Orbe de Mana:** Peso 1 | Orbe pequeno de cristal. Pode armazenar uma conjuração, que se ativa ao ser quebrado. É necessário conjurar tocando no orbe para armazenar a conjuração.
 
-**Veste Alquímica:** +1 Armadura | Peso 1 | +1 Armadura para dano de Fogo, Ácido ou Gelo
+**Veste Alquímica:** +1 Armadura | Peso 1 | +2 Armadura para [[Tipos de Dano|Dano de Calor]], [[Tipos de Dano|Dano Químico]] e [[Tipos de Dano|Dano de Frio]]
 
 **Frasco de Cristal:** Peso 0 | Consegue extrair mana pura de suas formas naturais. Após 24h de contato com fonte mágica, o frasco transforma-a em Mana Pura. Ao banhar um recipiente de mana com o conteúdo do frasco cheio, o recipiente absorve a mana pura, recuperando 3 ~~M~~.
 
@@ -53,7 +53,7 @@ Para cada característica escolhida, escolha também **1 Trauma**.
 
 O estudo virou cicatriz.
 
-**Escola de Magia:** Pode escolher uma das 4 escolas de magia: física, natural, vital ou mortal. Para feitiços dessa escola você recebe +5 de bônus de Alfabetização Mágica.
+**Escola de Magia:** Pode escolher uma das 4 escolas de magia: Física, Natural, Vital ou Mortal. Para feitiços dessa escola você recebe +5 de bônus de Alfabetização Mágica.
 
 ## Nível 2 — Tatuado pela Teoria
 

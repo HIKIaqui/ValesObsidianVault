@@ -1,5 +1,3 @@
-# Magia no Sistema
-
 Magia manipula [[Mana no Sistema|Mana]] por meio de feitiços e palavras mágicas que formam conjurações.
 
 ## Formando uma Conjuração
@@ -23,6 +21,8 @@ $$
 O teste utiliza [[Mente|Alfabetização Mágica]], salvo quando uma regra o substituir, como Malcor.
 
 Não há limite para a quantidade de Runas em uma conjuração, mas cada uma aumenta a dificuldade.
+
+O custo total de uma conjuração nunca é menor do que 1 ~~M~~, exceto quando definido o contrário, independente de descontos.
 
 ## Escolas
 

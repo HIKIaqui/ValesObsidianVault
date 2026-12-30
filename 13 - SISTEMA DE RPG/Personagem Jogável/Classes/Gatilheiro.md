@@ -86,7 +86,7 @@ Você não é um atirador, é o som que vem antes do disparo, e da morte.
 
 **Escolha 2 Características.**
 
-**Cabeça Fria:** Enquanto estiver com 2 ou menos de Estresse, seus acertos críticos causam o quádruplo do dano (Ao invés do dobro).
+**Cabeça Fria:** Enquanto estiver com 3 ou menos de Estresse, seus acertos críticos causam o triplo do dano (Ao invés do dobro).
 
 **Última no Pente:** Ao atirar a última bala do pente de uma arma, recebe +2 de Precisão.
 
