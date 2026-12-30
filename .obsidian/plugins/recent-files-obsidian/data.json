@@ -1,6 +1,30 @@
 {
   "recentFiles": [
     {
+      "basename": "Recarregar 1",
+      "path": "13 - SISTEMA DE RPG/Combate/Ações/Lista de Ações/Ações Comuns/Recarregar 1.md"
+    },
+    {
+      "basename": "Recarregar",
+      "path": "13 - SISTEMA DE RPG/Combate/Ações/Lista de Ações/Ações Comuns/Recarregar.md"
+    },
+    {
+      "basename": "Armas",
+      "path": "13 - SISTEMA DE RPG/Equipamento/Armas.md"
+    },
+    {
+      "basename": "Correr",
+      "path": "13 - SISTEMA DE RPG/Combate/Ações/Lista de Ações/Ações Comuns/Correr.md"
+    },
+    {
+      "basename": "Agarrar",
+      "path": "13 - SISTEMA DE RPG/Combate/Ações/Lista de Ações/Ações Comuns/Agarrar.md"
+    },
+    {
+      "basename": "Ajudar",
+      "path": "13 - SISTEMA DE RPG/Combate/Ações/Lista de Ações/Ações Comuns/Ajudar.md"
+    },
+    {
       "basename": "Magia Mortal no Sistema",
       "path": "13 - SISTEMA DE RPG/Sobrenatural/Magia/Magia Mortal no Sistema.md"
     },
@@ -175,30 +199,6 @@
     {
       "basename": "Investida Ofensiva",
       "path": "13 - SISTEMA DE RPG/Combate/Técnicas/Comuns/Investida Ofensiva.md"
-    },
-    {
-      "basename": "Leitura de Padrão",
-      "path": "13 - SISTEMA DE RPG/Combate/Técnicas/Comuns/Leitura de Padrão.md"
-    },
-    {
-      "basename": "Muralha de Carne",
-      "path": "13 - SISTEMA DE RPG/Combate/Técnicas/Comuns/Muralha de Carne.md"
-    },
-    {
-      "basename": "Pancada na Cabeça",
-      "path": "13 - SISTEMA DE RPG/Combate/Técnicas/Comuns/Pancada na Cabeça.md"
-    },
-    {
-      "basename": "Ponto de Ruptura",
-      "path": "13 - SISTEMA DE RPG/Combate/Técnicas/Comuns/Ponto de Ruptura.md"
-    },
-    {
-      "basename": "Pulo de Rato",
-      "path": "13 - SISTEMA DE RPG/Combate/Técnicas/Comuns/Pulo de Rato.md"
-    },
-    {
-      "basename": "Ankórra",
-      "path": "05 - Magia e Sistemas/Magia/Magia Mortal/Ankórra.md"
     }
   ],
   "omittedPaths": [],
