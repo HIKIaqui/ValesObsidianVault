@@ -11,10 +11,26 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Ruptura Cognitiva.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Ruptura Cognitiva"
             }
           }
         ]
@@ -226,15 +242,21 @@
       "pdf-plus:PDF++: Toggle auto-copy": false,
       "pdf-plus:PDF++: Toggle auto-focus": false,
       "pdf-plus:PDF++: Toggle auto-paste": false,
-      "rpg-manager:RPG Manager": false
+      "rpg-manager:RPG Manager": false,
+      "calendarium:Open Calendarium": false
     }
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "13 - SISTEMA DE RPG/Bestiário/Monstro/Amaldiçoado/Menor/Ficha - Amnésia.md",
+    "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Amnésia.md",
+    "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Esquecido.md",
+    "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Desfigurado.md",
+    "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Chaga.md",
+    "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Torturado.md",
     "13 - SISTEMA DE RPG/Combate/Furtividade.md",
     "13 - SISTEMA DE RPG/Combate/Combate.md",
     "13 - SISTEMA DE RPG/Bestiário/Monstro/Amaldiçoado/Menor/Ficha-Desfigurado.md",
-    "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Desfigurado.md",
     "13 - SISTEMA DE RPG/Combate/Ações/Lista de Ações/Ações Comuns/Corrigir Falha.md",
     "13 - SISTEMA DE RPG/Combate/Ações/Lista de Ações/Ações Comuns/Desemperrar.md",
     "13 - SISTEMA DE RPG/Combate/Ações/Lista de Ações/Ações Comuns/Recarregar 1.md",
@@ -252,11 +274,6 @@
     "13 - SISTEMA DE RPG/Atributos e Perícias/Constituição.md",
     "13 - SISTEMA DE RPG/Atributos e Perícias/Mente.md",
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Cheiro Forte.md",
-    "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Confusão.md",
-    "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Envenenamento Grave.md",
-    "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Envenenamento Leve.md",
-    "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Falta de Oxigênio.md",
-    "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Ligamento Estourado.md",
     "13 - SISTEMA DE RPG/Traços e Traumas/Traços/De Criaturas",
     "13 - SISTEMA DE RPG/Traços e Traumas/Traços/Sem título",
     "LICENSE",

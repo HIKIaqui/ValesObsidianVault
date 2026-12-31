@@ -1,6 +1,34 @@
 {
   "recentFiles": [
     {
+      "basename": "Ruptura Cognitiva",
+      "path": "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Ruptura Cognitiva.md"
+    },
+    {
+      "basename": "Ficha - Amnésia",
+      "path": "13 - SISTEMA DE RPG/Bestiário/Monstro/Amaldiçoado/Menor/Ficha - Amnésia.md"
+    },
+    {
+      "basename": "Amnésia",
+      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Amnésia.md"
+    },
+    {
+      "basename": "Esquecido",
+      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Esquecido.md"
+    },
+    {
+      "basename": "Desfigurado",
+      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Desfigurado.md"
+    },
+    {
+      "basename": "Chaga",
+      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Chaga.md"
+    },
+    {
+      "basename": "Torturado",
+      "path": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Torturado.md"
+    },
+    {
       "basename": "Ficha - Ressonante",
       "path": "13 - SISTEMA DE RPG/Bestiário/Monstro/Amaldiçoado/Médio/Ficha - Ressonante.md"
     },
@@ -171,34 +199,6 @@
     {
       "basename": "Chamado do Vendaval",
       "path": "13 - SISTEMA DE RPG/Combate/Técnicas/Elementais/Ar/Chamado do Vendaval.md"
-    },
-    {
-      "basename": "Contra-Rajada",
-      "path": "13 - SISTEMA DE RPG/Combate/Técnicas/Elementais/Ar/Contra-Rajada.md"
-    },
-    {
-      "basename": "Onda de Vento",
-      "path": "13 - SISTEMA DE RPG/Combate/Técnicas/Elementais/Ar/Onda de Vento.md"
-    },
-    {
-      "basename": "Salto Turbulento",
-      "path": "13 - SISTEMA DE RPG/Combate/Técnicas/Elementais/Ar/Salto Turbulento.md"
-    },
-    {
-      "basename": "Jato Contínuo",
-      "path": "13 - SISTEMA DE RPG/Combate/Técnicas/Elementais/Água/Jato Contínuo.md"
-    },
-    {
-      "basename": "Enxurrada Curta",
-      "path": "13 - SISTEMA DE RPG/Combate/Técnicas/Elementais/Água/Enxurrada Curta.md"
-    },
-    {
-      "basename": "Ataques Múltiplos",
-      "path": "13 - SISTEMA DE RPG/Combate/Técnicas/Comuns/Ataques Múltiplos.md"
-    },
-    {
-      "basename": "Contra-Ataque",
-      "path": "13 - SISTEMA DE RPG/Combate/Técnicas/Comuns/Contra-Ataque.md"
     }
   ],
   "omittedPaths": [],

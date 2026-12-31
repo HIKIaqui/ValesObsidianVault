@@ -46,7 +46,7 @@ actions:
   desc: Mira | Alcance 3 | Precisão +1 | 2d4 Maldição | Ao acertar, o alvo testa Vontade (Dif. 15). Se falhar, recebe [[Ruptura
     Cognitiva]].
 - name: Mordida Podre
-  desc: Porrada | Precisão 0 | 2d4 Perfurante
+  desc: Porrada | Precisão 0 | 2d6 Perfurante
 fraquezas:
 - name: Queima com Fogo
   desc: Sofre +1 Dado de Dano de Calor. Amnésias reduzidas a 0 PV por Dano de Calor não ativam **Existência Odiosa**.
