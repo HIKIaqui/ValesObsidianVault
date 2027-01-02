@@ -11,10 +11,26 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Amnésia.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Amnésia"
             }
           }
         ]
@@ -226,17 +242,18 @@
       "pdf-plus:PDF++: Toggle auto-copy": false,
       "pdf-plus:PDF++: Toggle auto-focus": false,
       "pdf-plus:PDF++: Toggle auto-paste": false,
-      "rpg-manager:RPG Manager": false
+      "rpg-manager:RPG Manager": false,
+      "calendarium:Open Calendarium": false
     }
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Chaga.md",
     "13 - SISTEMA DE RPG/Condições e Efeitos/Condições/Ruptura Cognitiva.md",
     "13 - SISTEMA DE RPG/Bestiário/Monstro/Amaldiçoado/Menor/Ficha - Amnésia.md",
     "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Amnésia.md",
     "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Esquecido.md",
     "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Desfigurado.md",
-    "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Chaga.md",
     "04 - Criaturas e Bestiário/Monstro/Amaldiçoado/Menor/Torturado.md",
     "13 - SISTEMA DE RPG/Combate/Furtividade.md",
     "13 - SISTEMA DE RPG/Combate/Combate.md",
